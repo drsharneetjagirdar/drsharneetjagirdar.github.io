@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drsharneetjagirdar.github.io/sitemap.xml
