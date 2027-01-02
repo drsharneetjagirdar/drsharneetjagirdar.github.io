@@ -6,10 +6,10 @@
 <style>
 /* VOICE occasion – a classroom game show
    IDEA TV quiz buzzer board in Thapar brand colours
-   PICTURE the live question board: big options, draining timer bar, team chips lighting up
+   PICTURE the live question board: big options, draining timer bar, player chips lighting up
    COLOUR Thapar Red #FC0000 ground, white ink, Thapar Cream #FFF8E9 accent, Maroon panels, options in Maroon, Black, Cream, Red
    TYPE Schibsted Grotesk 800 + 500
-   LAYOUT projector: question top, 2x2 options, team strip below; phone: four full-width buttons */
+   LAYOUT projector: question top, 2x2 options, player strip below; phone: four full-width buttons */
 :root{--m:#FC0000;--md:#931B1E;--ink:#fff;--am:#FFF8E9;--red:#FFF8E9;--c0:#931B1E;--c1:#000;--c2:#FFF8E9;--c3:#FC0000;--soft:rgba(255,255,255,.85)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -79,9 +79,9 @@ const BRAND = '<div class="brand"><img src="tiet-logo.png" alt="Thapar Institute
 function home(){
   if (params.get('room')) return joinForm(params.get('room'));
   app.innerHTML = `${BRAND}<h1>FIM Fastest Finger</h1>
-  <p class="sub">TM3438 Financial Institutions and Markets · team quiz</p>
+  <p class="sub">TM3438 Financial Institutions and Markets · individual quiz</p>
   <div class="home">
-    <div class="card"><h2>I’m a team</h2><p class="sub">Join from your phone with the room code on the projector.</p>
+    <div class="card"><h2>I’m a student</h2><p class="sub">Join from your phone with the room code on the projector.</p>
       <button class="am" id="goTeam">Join a game</button></div>
     <div class="card"><h2>I’m the host</h2><p class="sub">Run this on the classroom laptop and project it.</p>
       <label for="sess">Session</label><select id="sess">${BANK.map((b,i)=>`<option value="${i}">${esc(b.title)}</option>`).join('')}</select>
@@ -116,7 +116,8 @@ function host(bi, manual){
       let name = null;
       c.on('data', m => {
         if (m.t === 'join'){
-          name = String(m.name||'').trim().slice(0,24).toUpperCase() || 'TEAM';
+          name = String(m.name||'').trim().slice(0,24).toUpperCase() || 'PLAYER';
+          if (conns[name] && conns[name].open && conns[name] !== c){ let k = 2; while (conns[name + ' ' + k] && conns[name + ' ' + k].open) k++; name = name + ' ' + k; }
           conns[name] = c;
           if (!S.teams[name]) S.teams[name] = {name, score:0};
           c.send({t:'joined', name, score:S.teams[name].score, title:bank.title});
@@ -175,11 +176,11 @@ function host(bi, manual){
     if (S.phase === 'lobby'){
       const url = baseUrl + '?room=' + code;
       app.innerHTML = head + `<div class="lobby" style="margin-top:18px"><div>${BRAND}
-        <h1>${manual ? 'Add your teams' : 'Join the game'}</h1>
-        ${manual ? `<div class="row"><input id="tn" placeholder="Team name" maxlength="24" style="max-width:340px"><button class="am" id="add">Add team</button></div>`
+        <h1>${manual ? 'Add the players' : 'Join the game'}</h1>
+        ${manual ? `<div class="row"><input id="tn" placeholder="Student name" maxlength="24" style="max-width:340px"><button class="am" id="add">Add player</button></div>`
         : `<p class="sub">Open <b>${esc(baseUrl.replace(/^https?:\/\//,''))}</b> → Join a game</p><div class="big">${peer && peer.open ? code : '····'}</div>`}
         ${S.err ? `<p class="fast">${esc(S.err)}</p>` : ''}
-        <h2 style="margin-top:22px">${teamList().length} team${teamList().length===1?'':'s'} ready</h2><div class="teams">${chips || '<span class="sub">Waiting for teams…</span>'}</div>
+        <h2 style="margin-top:22px">${teamList().length} player${teamList().length===1?'':'s'} ready</h2><div class="teams">${chips || '<span class="sub">Waiting for players…</span>'}</div>
         <div class="row" style="margin-top:22px"><button class="am" id="go" ${teamList().length?'':'disabled'}>Start quiz · ${bank.qs.length} questions</button><button class="ghost" id="back">Back</button></div>
       </div>${manual ? '' : '<div id="qrbox"></div>'}</div>`;
       if (!manual && peer && peer.open && window.QRCode) new QRCode(document.getElementById('qrbox'), {text:url, width:260, height:260});
@@ -191,7 +192,7 @@ function host(bi, manual){
         ${rev ? '' : '<div class="bar"><i style="transition:width .1s linear"></i></div>'}
         <div class="q">${esc(q.q)}</div>
         <div class="grid2">${q.o.map((o,i)=>`<div class="opt o${i} ${rev ? (i===q.a?'win':'dim') : ''}"><b>${L[i]}</b>${esc(o)}</div>`).join('')}</div>
-        ${rev ? (manual ? `<p class="fast">Tap +10 for the fastest correct team, +5 for other correct teams.</p>` : S.fastest ? `<div class="fast">⚡ Fastest finger: ${esc(S.fastest.name)} · ${(S.fastest.ms/1000).toFixed(2)} s</div>` : `<div class="fast">No team got this one.</div>`) + `<p class="why">${esc(q.why||'')}</p>` : ''}
+        ${rev ? (manual ? `<p class="fast">Tap +10 for the fastest correct student, +5 for other correct students.</p>` : S.fastest ? `<div class="fast">⚡ Fastest finger: ${esc(S.fastest.name)} · ${(S.fastest.ms/1000).toFixed(2)} s</div>` : `<div class="fast">Nobody got this one.</div>`) + `<p class="why">${esc(q.why||'')}</p>` : ''}
         <div class="teams">${chips}</div>
         <div class="row" style="margin-top:16px">${rev ? `<button class="am" id="nx">Leaderboard</button>` : `<button class="am" id="rv">${manual?'Reveal answer':'Stop and reveal'}</button><span class="sub">${manual?'':Object.keys(S.answers).length+' answered'}</span>`}</div>`;
       if (rev){ nx.onclick = board; app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { S.teams[b.dataset.a].score += +b.dataset.p; b.parentNode.classList.add('on'); }); }
@@ -200,7 +201,7 @@ function host(bi, manual){
       const r = ranked();
       app.innerHTML = head + `<h1 style="margin-top:14px">${S.phase==='end' ? '🏆 Final results' : 'Leaderboard'}</h1>
         ${S.phase==='end' && r[0] ? `<div class="fast">Winners: ${esc(r[0].name)} with ${r[0].score} points</div>` : ''}
-        <table class="board">${r.map((t,i)=>`<tr><td>${i+1}. ${esc(t.name)}</td><td>${t.score}</td></tr>`).join('')}</table>
+        <table class="board">${r.slice(0,10).map((t,i)=>`<tr><td>${i+1}. ${esc(t.name)}</td><td>${t.score}</td></tr>`).join('')}</table>${r.length>10?`<p class="sub">…and ${r.length-10} more – check your phone for your rank</p>`:''}
         <div class="row" style="margin-top:18px">${S.phase==='end' ? `<button class="am" id="again">New game</button>` : `<button class="am" id="nx">${S.qi+1 >= bank.qs.length ? 'Final results' : 'Next question'}</button>`}</div>`;
       if (S.phase==='end') again.onclick = () => { if (peer) peer.destroy(); location.href = baseUrl; };
       else nx.onclick = next;
@@ -225,7 +226,7 @@ function joinForm(pre){
   app.className = 'wrap phone';
   app.innerHTML = `<h1>Join the game</h1><p class="sub">FIM Fastest Finger</p>
     <form id="jf" class="card"><label for="rc">Room code</label><input id="rc" inputmode="numeric" maxlength="4" value="${esc(pre)}" required>
-    <label for="tm">Team name</label><input id="tm" maxlength="24" value="${esc(saved)}" required>
+    <label for="tm">Your name</label><input id="tm" maxlength="24" value="${esc(saved)}" required>
     <button class="am" style="width:100%;margin-top:18px">Join</button><p class="small" id="st"></p></form>`;
   jf.onsubmit = e => { e.preventDefault(); const n = tm.value.trim(); try { localStorage.setItem('fimq-team', n); } catch(e){} team(rc.value.trim(), n); };
 }
