@@ -1,0 +1,268 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>FIM Fastest Finger</title>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion – a classroom game show
+   IDEA TV quiz buzzer board in Thapar maroon
+   PICTURE the live question board: big options, draining timer bar, team chips lighting up
+   COLOUR maroon #7b1428 ground, white ink, amber #f4b400 accent, four option colours
+   TYPE Schibsted Grotesk 800 + 500
+   LAYOUT projector: question top, 2x2 options, team strip below; phone: four full-width buttons */
+:root{--m:#7b1428;--md:#5a0e1d;--ink:#fff;--am:#f4b400;--c0:#e8573f;--c1:#2a7de1;--c2:#f4b400;--c3:#1f9d62;--soft:rgba(255,255,255,.72)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--m);color:var(--ink);font:500 17px/1.45 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.wrap{min-height:100%;display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top)) max(4vw,16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(4vw,16px,env(safe-area-inset-left))}
+h1{font-weight:800;font-size:clamp(30px,5vw,56px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-weight:800;font-size:clamp(22px,3vw,36px);line-height:1.1;margin:0 0 12px}
+.sub{color:var(--soft)}
+button,select,input{font:inherit;border-radius:12px;border:0}
+button{cursor:pointer;background:#fff;color:var(--md);font-weight:700;padding:12px 20px;min-height:48px}
+button.am{background:var(--am);color:#221}
+button.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+button:disabled{opacity:.45;cursor:default}
+input,select{padding:12px 14px;background:#fff;color:#111;border:2px solid transparent;width:100%;font-size:18px}
+input:focus,select:focus{outline:3px solid var(--am)}
+label{display:block;font-weight:700;margin:14px 0 6px}
+.card{background:var(--md);border-radius:18px;padding:22px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.home{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:24px}
+.big{font-size:clamp(40px,9vw,110px);font-weight:800;letter-spacing:.06em;line-height:1}
+.teams{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-weight:700}
+.chip.on{background:var(--am);color:#221}
+.chip button{min-height:30px;padding:2px 10px;margin-left:6px;font-size:14px}
+.q{font-size:clamp(24px,3.6vw,46px);font-weight:800;line-height:1.15;margin:8px 0 18px}
+.opt{border-radius:16px;padding:18px 20px;font-size:clamp(18px,2.4vw,30px);font-weight:700;display:flex;gap:14px;align-items:center;color:#fff;text-align:left;min-height:84px}
+.opt b{background:rgba(0,0,0,.22);border-radius:10px;padding:2px 12px}
+.o0{background:var(--c0)}.o1{background:var(--c1)}.o2{background:var(--c2);color:#221}.o3{background:var(--c3)}
+.opt.dim{opacity:.25}.opt.win{outline:6px solid #fff}
+.bar{height:12px;background:rgba(255,255,255,.18);border-radius:8px;overflow:hidden;margin:6px 0 16px}
+.bar i{display:block;height:100%;background:var(--am);width:100%}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.board{width:100%;border-collapse:collapse;font-size:clamp(18px,2.2vw,28px)}
+.board td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.18)}
+.board td:last-child{text-align:right;font-weight:800;white-space:nowrap}
+.board tr:first-child td{color:var(--am)}
+.fast{background:var(--am);color:#221;border-radius:16px;padding:14px 18px;font-weight:800;font-size:clamp(18px,2.4vw,30px);margin:14px 0}
+.why{color:var(--soft);margin-top:10px}
+.phone .opt{width:100%;min-height:clamp(70px,17vh,140px);justify-content:flex-start;font-size:18px;line-height:1.2}
+.phone .grid2{grid-template-columns:1fr 1fr}
+.msg{font-size:clamp(22px,6vw,34px);font-weight:800;text-align:center;margin:auto 0}
+.small{font-size:14px;color:var(--soft)}
+#qrbox{background:#fff;padding:12px;border-radius:14px;width:max-content}
+.lobby{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:start}
+@media(max-width:700px){.lobby{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.phone .grid2{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none!important}}
+</style></head><body>
+<div class="wrap" id="app"><p>Loading…</p></div>
+<script src="questions.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const app = document.getElementById('app');
+const PFX = 'tslas-fimq-';
+const DUR = 20;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L = ['A','B','C','D'];
+const params = new URLSearchParams(location.search);
+const baseUrl = location.origin + location.pathname;
+
+/* ---------- HOME ---------- */
+function home(){
+  if (params.get('room')) return joinForm(params.get('room'));
+  app.innerHTML = `<h1>FIM Fastest Finger</h1>
+  <p class="sub">TM3438 Financial Institutions and Markets · team quiz</p>
+  <div class="home">
+    <div class="card"><h2>I’m a team</h2><p class="sub">Join from your phone with the room code on the projector.</p>
+      <button class="am" id="goTeam">Join a game</button></div>
+    <div class="card"><h2>I’m the host</h2><p class="sub">Run this on the classroom laptop and project it.</p>
+      <label for="sess">Session</label><select id="sess">${BANK.map((b,i)=>`<option value="${i}">${esc(b.title)}</option>`).join('')}</select>
+      <div class="row" style="margin-top:16px"><button class="am" id="goHost">Start live game</button><button class="ghost" id="goManual">No internet? Manual mode</button></div></div>
+  </div>`;
+  goTeam.onclick = () => joinForm('');
+  goHost.onclick = () => host(+sess.value, false);
+  goManual.onclick = () => host(+sess.value, true);
+}
+
+/* ---------- HOST ---------- */
+function host(bi, manual){
+  const bank = BANK[bi];
+  const S = {teams:{}, qi:-1, phase:'lobby', answers:{}, timer:null, t0:0};
+  const conns = {};
+  let code = String(Math.floor(1000 + Math.random()*9000));
+  let peer = null;
+
+  const teamList = () => Object.values(S.teams);
+  const send = (name, msg) => { const c = conns[name]; if (c && c.open) c.send(msg); };
+  const bcast = msg => Object.keys(conns).forEach(n => send(n, msg));
+  const ranked = () => teamList().sort((a,b)=>b.score-a.score);
+
+  function startPeer(){
+    peer = new Peer(PFX + code);
+    peer.on('open', () => render());
+    peer.on('error', e => {
+      if (e.type === 'unavailable-id'){ code = String(Math.floor(1000 + Math.random()*9000)); peer.destroy(); startPeer(); }
+      else { S.err = 'Connection problem (' + e.type + '). Check the internet, or use Manual mode.'; render(); }
+    });
+    peer.on('connection', c => {
+      let name = null;
+      c.on('data', m => {
+        if (m.t === 'join'){
+          name = String(m.name||'').trim().slice(0,24).toUpperCase() || 'TEAM';
+          conns[name] = c;
+          if (!S.teams[name]) S.teams[name] = {name, score:0};
+          c.send({t:'joined', name, score:S.teams[name].score, title:bank.title});
+          if (S.phase === 'q') c.send(qMsg());
+          render();
+        } else if (m.t === 'ans' && name && S.phase === 'q' && m.qi === S.qi && !(name in S.answers)){
+          S.answers[name] = {choice:+m.choice, ms:Math.max(0, Math.round(+m.ms)||99999)};
+          render();
+          if (Object.keys(S.answers).length >= Object.keys(conns).filter(n=>conns[n].open).length) reveal();
+        }
+      });
+      c.on('close', () => { if (name && conns[name] === c) delete conns[name]; render(); });
+    });
+  }
+
+  const qMsg = () => { const q = bank.qs[S.qi]; return {t:'q', qi:S.qi, n:bank.qs.length, q:q.q, o:q.o, dur:DUR}; };
+
+  function next(){
+    clearInterval(S.timer);
+    S.qi++;
+    if (S.qi >= bank.qs.length){ S.phase = 'end'; ranked().forEach((t,i)=>send(t.name,{t:'end', rank:i+1, of:teamList().length, score:t.score})); return render(); }
+    S.phase = 'q'; S.answers = {}; S.t0 = Date.now(); S.fastest = null;
+    bcast(qMsg());
+    render();
+    S.timer = setInterval(() => {
+      const left = DUR - (Date.now()-S.t0)/1000;
+      const b = document.querySelector('.bar i'); if (b) b.style.width = Math.max(0,left/DUR*100) + '%';
+      const t = document.getElementById('secs'); if (t) t.textContent = Math.max(0, Math.ceil(left));
+      if (left <= 0) reveal();
+    }, 100);
+  }
+
+  function reveal(){
+    if (S.phase !== 'q') return;
+    clearInterval(S.timer);
+    const q = bank.qs[S.qi];
+    S.phase = 'reveal';
+    if (!manual){
+      const right = Object.entries(S.answers).filter(([,a])=>a.choice===q.a).sort((x,y)=>x[1].ms-y[1].ms);
+      S.fastest = right.length ? {name:right[0][0], ms:right[0][1].ms} : null;
+      right.forEach(([n],i) => { S.teams[n].score += i===0 ? 10 : 5; });
+      Object.keys(conns).forEach(n => {
+        const a = S.answers[n]; const ok = a && a.choice===q.a;
+        send(n, {t:'reveal', qi:S.qi, correct:q.a, opt:q.o[q.a], ok, answered:!!a, pts: ok ? (S.fastest && S.fastest.name===n ? 10 : 5) : 0, fastest:S.fastest && S.fastest.name===n, score:S.teams[n].score});
+      });
+    }
+    render();
+  }
+
+  function board(){ S.phase = 'board'; const r = ranked(); r.forEach((t,i)=>send(t.name,{t:'rank', rank:i+1, of:r.length, score:t.score})); render(); }
+
+  function render(){
+    const q = bank.qs[S.qi];
+    const chips = teamList().map(t => `<span class="chip ${S.phase==='q' && (t.name in S.answers) ? 'on':''}">${esc(t.name)}${manual && S.phase==='reveal' ? ` <button data-a="${esc(t.name)}" data-p="10">+10</button><button data-a="${esc(t.name)}" data-p="5">+5</button>` : ''}</span>`).join('');
+    const head = `<div class="top"><span class="sub">${esc(bank.title)}${manual?' · manual mode':' · room '+code}</span><span class="row"><button class="ghost" id="fs">Full screen</button></span></div>`;
+    if (S.phase === 'lobby'){
+      const url = baseUrl + '?room=' + code;
+      app.innerHTML = head + `<div class="lobby" style="margin-top:18px"><div>
+        <h1>${manual ? 'Add your teams' : 'Join the game'}</h1>
+        ${manual ? `<div class="row"><input id="tn" placeholder="Team name" maxlength="24" style="max-width:340px"><button class="am" id="add">Add team</button></div>`
+        : `<p class="sub">Open <b>${esc(baseUrl.replace(/^https?:\/\//,''))}</b> → Join a game</p><div class="big">${peer && peer.open ? code : '····'}</div>`}
+        ${S.err ? `<p class="fast">${esc(S.err)}</p>` : ''}
+        <h2 style="margin-top:22px">${teamList().length} team${teamList().length===1?'':'s'} ready</h2><div class="teams">${chips || '<span class="sub">Waiting for teams…</span>'}</div>
+        <div class="row" style="margin-top:22px"><button class="am" id="go" ${teamList().length?'':'disabled'}>Start quiz · ${bank.qs.length} questions</button><button class="ghost" id="back">Back</button></div>
+      </div>${manual ? '' : '<div id="qrbox"></div>'}</div>`;
+      if (!manual && peer && peer.open && window.QRCode) new QRCode(document.getElementById('qrbox'), {text:url, width:260, height:260});
+      if (manual){ const add = () => { const n = tn.value.trim().slice(0,24).toUpperCase(); if (n && !S.teams[n]) S.teams[n] = {name:n, score:0}; render(); document.getElementById('tn').focus(); }; document.getElementById('add').onclick = add; tn.onkeydown = e => { if (e.key==='Enter') add(); }; }
+      go.onclick = next; back.onclick = () => { if (peer) peer.destroy(); home(); };
+    } else if (S.phase === 'q' || S.phase === 'reveal'){
+      const rev = S.phase === 'reveal';
+      app.innerHTML = head + `<div class="top"><h2 style="margin:10px 0 0">Question ${S.qi+1} of ${bank.qs.length}</h2><span class="big" style="font-size:48px" id="secs">${rev ? '' : DUR}</span></div>
+        ${rev ? '' : '<div class="bar"><i style="transition:width .1s linear"></i></div>'}
+        <div class="q">${esc(q.q)}</div>
+        <div class="grid2">${q.o.map((o,i)=>`<div class="opt o${i} ${rev ? (i===q.a?'win':'dim') : ''}"><b>${L[i]}</b>${esc(o)}</div>`).join('')}</div>
+        ${rev ? (manual ? `<p class="fast">Tap +10 for the fastest correct team, +5 for other correct teams.</p>` : S.fastest ? `<div class="fast">⚡ Fastest finger: ${esc(S.fastest.name)} · ${(S.fastest.ms/1000).toFixed(2)} s</div>` : `<div class="fast">No team got this one.</div>`) + `<p class="why">${esc(q.why||'')}</p>` : ''}
+        <div class="teams">${chips}</div>
+        <div class="row" style="margin-top:16px">${rev ? `<button class="am" id="nx">Leaderboard</button>` : `<button class="am" id="rv">${manual?'Reveal answer':'Stop and reveal'}</button><span class="sub">${manual?'':Object.keys(S.answers).length+' answered'}</span>`}</div>`;
+      if (rev){ nx.onclick = board; app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { S.teams[b.dataset.a].score += +b.dataset.p; b.parentNode.classList.add('on'); }); }
+      else rv.onclick = reveal;
+    } else if (S.phase === 'board' || S.phase === 'end'){
+      const r = ranked();
+      app.innerHTML = head + `<h1 style="margin-top:14px">${S.phase==='end' ? '🏆 Final results' : 'Leaderboard'}</h1>
+        ${S.phase==='end' && r[0] ? `<div class="fast">Winners: ${esc(r[0].name)} with ${r[0].score} points</div>` : ''}
+        <table class="board">${r.map((t,i)=>`<tr><td>${i+1}. ${esc(t.name)}</td><td>${t.score}</td></tr>`).join('')}</table>
+        <div class="row" style="margin-top:18px">${S.phase==='end' ? `<button class="am" id="again">New game</button>` : `<button class="am" id="nx">${S.qi+1 >= bank.qs.length ? 'Final results' : 'Next question'}</button>`}</div>`;
+      if (S.phase==='end') again.onclick = () => { if (peer) peer.destroy(); location.href = baseUrl; };
+      else nx.onclick = next;
+    }
+    const fs = document.getElementById('fs'); if (fs) fs.onclick = () => { (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(()=>{}); };
+  }
+
+  document.onkeydown = e => {
+    if (e.target.tagName === 'INPUT') return;
+    if (e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); const b = document.getElementById('nx') || document.getElementById('rv') || document.getElementById('go'); if (b && !b.disabled) b.click(); }
+  };
+  if (!manual){
+    if (!window.Peer){ S.err = 'Could not load the live-game library. Check the internet, or use Manual mode.'; }
+    else startPeer();
+  }
+  render();
+}
+
+/* ---------- TEAM (phone) ---------- */
+function joinForm(pre){
+  let saved = ''; try { saved = localStorage.getItem('fimq-team') || ''; } catch(e){}
+  app.className = 'wrap phone';
+  app.innerHTML = `<h1>Join the game</h1><p class="sub">FIM Fastest Finger</p>
+    <form id="jf" class="card"><label for="rc">Room code</label><input id="rc" inputmode="numeric" maxlength="4" value="${esc(pre)}" required>
+    <label for="tm">Team name</label><input id="tm" maxlength="24" value="${esc(saved)}" required>
+    <button class="am" style="width:100%;margin-top:18px">Join</button><p class="small" id="st"></p></form>`;
+  jf.onsubmit = e => { e.preventDefault(); const n = tm.value.trim(); try { localStorage.setItem('fimq-team', n); } catch(e){} team(rc.value.trim(), n); };
+}
+
+function team(code, name){
+  if (!window.Peer){ st.textContent = 'Could not load the game library. Check your internet.'; return; }
+  st.textContent = 'Connecting…';
+  const peer = new Peer();
+  let c = null, qi = -1, shown = 0, me = name, done = false;
+  const show = h => { app.innerHTML = h; };
+  peer.on('error', e => { if (!done) show(`<p class="msg">Could not reach room ${esc(code)}.</p><button class="am" onclick="location.reload()">Try again</button>`); });
+  peer.on('open', () => {
+    c = peer.connect(PFX + code, {reliable:true});
+    c.on('open', () => c.send({t:'join', name}));
+    c.on('close', () => show(`<p class="msg">Disconnected.</p><button class="am" onclick="location.reload()">Rejoin</button>`));
+    c.on('data', m => {
+      done = true;
+      if (m.t === 'joined'){ me = m.name; show(`<p class="small">${esc(m.title)}</p><p class="msg">You’re in, ${esc(me)}!<br><span class="sub" style="font-size:18px">Watch the projector. Questions appear here.</span></p>`); }
+      else if (m.t === 'q'){
+        qi = m.qi;
+        show(`<div class="top"><b>${esc(me)}</b><span class="sub">Q${m.qi+1}/${m.n}</span></div><p style="font-weight:700;font-size:19px">${esc(m.q)}</p>
+          <div class="grid2" style="flex:1">${m.o.map((o,i)=>`<button class="opt o${i}" data-i="${i}"><b>${L[i]}</b><span>${esc(o)}</span></button>`).join('')}</div>`);
+        shown = performance.now();
+        app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
+          const ms = performance.now() - shown;
+          c.send({t:'ans', qi, choice:+b.dataset.i, ms});
+          show(`<p class="msg">Locked in: ${L[b.dataset.i]}<br><span class="sub" style="font-size:18px">${(ms/1000).toFixed(2)} s · waiting for the reveal</span></p>`);
+        });
+      }
+      else if (m.t === 'reveal'){
+        show(`<p class="msg">${m.ok ? (m.fastest ? '⚡ Fastest finger! +10' : '✅ Correct! +5') : (m.answered ? '❌ Not this time' : '⏱ Too slow')}<br>
+          <span class="sub" style="font-size:18px">Answer: ${L[m.correct]} – ${esc(m.opt)}<br>Your score: ${m.score}</span></p>`);
+      }
+      else if (m.t === 'rank') show(`<p class="msg">You’re #${m.rank} of ${m.of}<br><span class="sub" style="font-size:18px">${m.score} points</span></p>`);
+      else if (m.t === 'end') show(`<p class="msg">${m.rank===1?'🏆 You won!':'Final: #'+m.rank+' of '+m.of}<br><span class="sub" style="font-size:18px">${m.score} points</span></p>`);
+    });
+  });
+}
+
+home();
+}
+</script>
+</body></html>
