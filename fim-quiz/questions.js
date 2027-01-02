@@ -497,4 +497,164 @@ window.BANK = [
       { q: "₹100 cr performance guarantee, 100% risk weight, 11.5% capital:", o: ["₹1.15 cr", "₹5.75 cr", "₹11.5 cr", "₹50 cr"], a: 1, why: "100 × 50% × 11.5%." }
     ]
   }
+,{
+    id: 31,
+    title: "Session 31 – Insurance: Life vs General",
+    qs: [
+      { q: "LIC was formed in…", o: ["1947", "1956", "1969", "1972"], a: 1, why: "1 September 1956." },
+      { q: "General insurance was nationalised in…", o: ["1956", "1969", "1972", "1999"], a: 2, why: "GIC and four subsidiaries." },
+      { q: "Cheapest form of life cover…", o: ["Endowment", "Whole life", "Term", "ULIP"], a: 2, why: "Pure protection." },
+      { q: "Principle requiring full disclosure by both sides…", o: ["Indemnity", "Utmost good faith", "Subrogation", "Contribution"], a: 1, why: "Uberrimae fidei." },
+      { q: "Which is NOT general insurance?", o: ["Motor", "Health", "Fire", "Endowment"], a: 3, why: "Endowment is life insurance." },
+      { q: "IRDA Act was passed in…", o: ["1938", "1956", "1999", "2015"], a: 2, why: "Opened the sector to private insurers." },
+      { q: "FDI cap in insurers after December 2025…", o: ["26%", "49%", "74%", "100%"], a: 3, why: "Sabka Bima Sabki Raksha law." },
+      { q: "About how many insurers merged into LIC?", o: ["14", "57", "245", "1,000"], a: 2, why: "Insurers and provident societies." },
+      { q: "LIC's IPO issue price was…", o: ["₹867", "₹949", "₹1,000", "₹2,150"], a: 1, why: "May 2022." },
+      { q: "Minimum solvency margin for insurers…", o: ["100%", "125%", "150%", "200%"], a: 2, why: "Assets 1.5× liabilities." }
+    ]
+  },
+  {
+    id: 32,
+    title: "Session 32 – ULIPs and IRDAI",
+    qs: [
+      { q: "ULIP stands for…", o: ["Unit-linked insurance plan", "Universal life insurance policy", "Unified loan insurance plan", "Unit life investment product"], a: 0, why: "Insurance + market-linked units." },
+      { q: "ULIP lock-in since 2010…", o: ["3 years", "5 years", "7 years", "10 years"], a: 1, why: "Raised from three years." },
+      { q: "SEBI barred 14 insurers from ULIPs on…", o: ["9 Apr 2010", "18 Jun 2010", "1 Sep 2010", "2 Jul 2001"], a: 0, why: "The turf war began." },
+      { q: "Who won control of ULIPs?", o: ["SEBI", "IRDA", "RBI", "AMFI"], a: 1, why: "By ordinance, June 2010." },
+      { q: "Charge for the cost of life cover…", o: ["Allocation charge", "Mortality charge", "Fund management charge", "Switching charge"], a: 1, why: "Mortality." },
+      { q: "Cap on ULIP fund management charge…", o: ["0.5%", "1.35%", "2.25%", "5%"], a: 1, why: "IRDA rules." },
+      { q: "Minimum ULIP cover vs annual premium…", o: ["2×", "5×", "10×", "20×"], a: 2, why: "At least 10 times." },
+      { q: "Premium ₹1 lakh, charges ₹9,200: invested…", o: ["₹81,000", "₹90,800", "₹95,000", "₹1,00,000"], a: 1, why: "1,00,000 – 9,200." },
+      { q: "Usually cheaper alternative to a ULIP…", o: ["Endowment", "Term plan + mutual fund", "Whole life", "Fixed deposit"], a: 1, why: "Separate protection and investment." },
+      { q: "Before 2010 ULIP charges were mostly…", o: ["Even", "Front-loaded", "Zero", "Back-loaded"], a: 1, why: "High first-year charges." }
+    ]
+  },
+  {
+    id: 33,
+    title: "Session 33 – Mutual Funds",
+    qs: [
+      { q: "Mutual funds are regulated by…", o: ["RBI", "SEBI", "IRDAI", "PFRDA"], a: 1, why: "SEBI (Mutual Funds) Regulations, 1996." },
+      { q: "The entity that runs schemes…", o: ["Sponsor", "AMC", "Custodian", "RTA"], a: 1, why: "Asset management company." },
+      { q: "Holds the fund's securities…", o: ["Trustee", "AMC", "Custodian", "Broker"], a: 2, why: "Custodian." },
+      { q: "Fund you can buy or redeem any day at NAV…", o: ["Closed-ended", "Open-ended", "Interval", "FMP"], a: 1, why: "Open-ended." },
+      { q: "US-64 repurchases were suspended on…", o: ["2 Jul 2001", "23 Apr 2020", "1 Jan 2003", "9 Apr 2010"], a: 0, why: "For six months." },
+      { q: "US-64's basic flaw was…", o: ["Too much disclosure", "Prices not linked to NAV", "Only debt holdings", "SEBI control"], a: 1, why: "Administered prices." },
+      { q: "Mutual fund assets in Nov 2026…", o: ["₹28.96 lakh cr", "₹55 lakh cr", "₹88.89 lakh cr", "₹150 lakh cr"], a: 2, why: "AMFI data." },
+      { q: "Direct plans were introduced in…", o: ["2009", "2013", "2017", "2020"], a: 1, why: "January 2013." },
+      { q: "Private fund houses were allowed from…", o: ["1964", "1987", "1993", "2003"], a: 2, why: "1993." },
+      { q: "SIP helps through…", o: ["Timing the market", "Rupee cost averaging", "Leverage", "Tax evasion"], a: 1, why: "More units when prices are low." }
+    ]
+  },
+  {
+    id: 34,
+    title: "Session 34 – NAV Calculation",
+    qs: [
+      { q: "NAV = (Assets – liabilities) ÷ …", o: ["Price", "Units outstanding", "Expense ratio", "Benchmark"], a: 1, why: "Per-unit value." },
+      { q: "Assets 520, liabilities 20, units 25 crore: NAV =", o: ["₹18", "₹20", "₹20.8", "₹25"], a: 1, why: "500 ÷ 25." },
+      { q: "Is a ₹10 NAV cheaper than ₹850 NAV with the same portfolio?", o: ["Yes", "No", "Only in bull markets", "Only for SIPs"], a: 1, why: "Returns are in %." },
+      { q: "Entry load was abolished in…", o: ["2003", "2009", "2013", "2017"], a: 1, why: "By SEBI." },
+      { q: "Expense ratio is charged…", o: ["Separately yearly", "Inside the NAV daily", "At redemption only", "Never"], a: 1, why: "Deducted from NAV." },
+      { q: "Equity fund cut-off time…", o: ["1 pm", "1:30 pm", "3 pm", "3:30 pm"], a: 2, why: "For same-day NAV." },
+      { q: "NAV ₹20 → ₹40 in 5 years: CAGR ≈", o: ["10%", "14.9%", "20%", "100%"], a: 1, why: "2^(1/5) – 1." },
+      { q: "Return measure for SIPs…", o: ["CAGR", "XIRR", "Absolute", "Yield"], a: 1, why: "Handles many dated cash flows." },
+      { q: "An IDCW (dividend) payout…", o: ["Is extra income", "Reduces NAV by the same amount", "Raises NAV", "Is tax-free"], a: 1, why: "Your own money returned." },
+      { q: "Best thing to compare instead of NAV…", o: ["Fund logo", "Expense ratio and returns vs benchmark", "Launch price", "Number of units"], a: 1, why: "Cost and quality." }
+    ]
+  },
+  {
+    id: 35,
+    title: "Session 35 – Debt Market",
+    qs: [
+      { q: "Bonds issued by state governments…", o: ["T-bills", "SDLs", "CPs", "CDs"], a: 1, why: "State development loans." },
+      { q: "8% bond at ₹96: current yield ≈", o: ["7.68%", "8%", "8.33%", "9.6%"], a: 2, why: "8 ÷ 96." },
+      { q: "When yields rise, bond prices…", o: ["Rise", "Fall", "Stay", "Double"], a: 1, why: "The seesaw." },
+      { q: "RBI Retail Direct was launched on…", o: ["12 Nov 2021", "1 Apr 2020", "28 Jun 2024", "8 Nov 2016"], a: 0, why: "By the Prime Minister." },
+      { q: "Minimum non-competitive bid…", o: ["₹1,000", "₹10,000", "₹1 lakh", "₹5 lakh"], a: 1, why: "₹10,000." },
+      { q: "RBI's G-sec trading platform…", o: ["NDS-OM", "SWIFT", "NEFT", "TReDS"], a: 0, why: "Negotiated Dealing System – Order Matching." },
+      { q: "Short yields above long yields…", o: ["Normal curve", "Flat curve", "Inverted curve", "Steep curve"], a: 2, why: "Often before slowdowns." },
+      { q: "Indian G-secs joined J.P. Morgan's index in…", o: ["2021", "2023", "June 2024", "2026"], a: 2, why: "GBI-EM." },
+      { q: "Central G-secs carry no…", o: ["Price risk", "Default risk in rupees", "Inflation risk", "Rate risk"], a: 1, why: "But prices still move." },
+      { q: "Dated G-secs pay coupons…", o: ["Monthly", "Half-yearly", "Never", "At maturity only"], a: 1, why: "Twice a year." }
+    ]
+  },
+  {
+    id: 36,
+    title: "Session 36 – Stock Market Operations",
+    qs: [
+      { q: "Indian equity settlement cycle…", o: ["T+0 only", "T+1", "T+2", "T+3"], a: 1, why: "Since January 2023." },
+      { q: "Guarantees settlement if a party defaults…", o: ["Broker", "Clearing corporation", "Depository", "Bank"], a: 1, why: "Novation and guarantee fund." },
+      { q: "Holds shares electronically…", o: ["Exchange", "Depository", "AMC", "Registrar"], a: 1, why: "NSDL and CDSL." },
+      { q: "Order at a set price or better…", o: ["Market", "Limit", "Stop-loss", "IOC"], a: 1, why: "Limit order." },
+      { q: "Optional same-day settlement began in…", o: ["2002", "2023", "March 2024", "2026"], a: 2, why: "For select stocks." },
+      { q: "Karvy misused client securities worth about…", o: ["₹230 crore", "₹2,300 crore", "₹23,000 crore", "₹13,000 crore"], a: 1, why: "95,000+ clients." },
+      { q: "SEBI barred Karvy from new clients on…", o: ["22 Nov 2019", "28 Apr 2023", "1 Jan 2020", "23 Apr 2020"], a: 0, why: "Ex parte order." },
+      { q: "What replaced broad powers of attorney?", o: ["ASBA", "DDPI", "KYC", "UPI"], a: 1, why: "Demat debit and pledge instruction." },
+      { q: "Karvy and its promoter were banned for…", o: ["1 year", "3 years", "7 years", "Life"], a: 2, why: "April 2023." },
+      { q: "Daily settlement of futures gains/losses is…", o: ["Margin", "Mark-to-market", "Netting", "Pledge"], a: 1, why: "MTM." }
+    ]
+  },
+  {
+    id: 37,
+    title: "Session 37 – Futures and Options",
+    qs: [
+      { q: "A call option gives the buyer the right to…", o: ["Sell", "Buy", "Borrow", "Vote"], a: 1, why: "At the strike price." },
+      { q: "Break-even for a call buyer…", o: ["Strike – premium", "Strike + premium", "Premium only", "Spot price"], a: 1, why: "Strike + premium." },
+      { q: "Put, strike 25,000, premium 150, Nifty 24,600: profit/unit…", o: ["150", "250", "400", "–150"], a: 1, why: "400 – 150." },
+      { q: "Share of individual F&O traders who lost, FY22–24…", o: ["50%", "75%", "93%", "99%"], a: 2, why: "SEBI, Sept 2024." },
+      { q: "Net loss of individual traders in FY25…", o: ["₹10,000 cr", "₹40,824 cr", "₹1.06 lakh cr", "₹5 lakh cr"], a: 2, why: "SEBI, July 2025." },
+      { q: "Minimum contract size after Nov 2024…", o: ["₹5 lakh", "₹10 lakh", "₹15 lakh", "₹25 lakh"], a: 2, why: "Raised from ₹5 lakh." },
+      { q: "Weekly expiries allowed per exchange…", o: ["None", "One", "Three", "Unlimited"], a: 1, why: "One benchmark index." },
+      { q: "Who has unlimited potential loss?", o: ["Call buyer", "Put buyer", "Call seller", "Nobody"], a: 2, why: "Naked call writer." },
+      { q: "Using derivatives to reduce existing risk…", o: ["Speculation", "Hedging", "Arbitrage", "Scalping"], a: 1, why: "Hedging." },
+      { q: "Bought options lose value daily due to…", o: ["Time decay", "Dividends", "Margins", "Taxes only"], a: 0, why: "Theta." }
+    ]
+  },
+  {
+    id: 38,
+    title: "Session 38 – Foreign Capital",
+    qs: [
+      { q: "Threshold separating FDI from FPI…", o: ["5%", "10%", "25%", "51%"], a: 1, why: "10% of equity." },
+      { q: "FDI route needing no prior approval…", o: ["Government", "Automatic", "Prohibited", "Special"], a: 1, why: "Automatic route." },
+      { q: "FPIs register with…", o: ["RBI", "SEBI", "DPIIT", "ED"], a: 1, why: "SEBI." },
+      { q: "Bernanke hinted at tapering on…", o: ["22 May 2013", "28 Aug 2013", "4 Sep 2013", "15 Sep 2008"], a: 0, why: "The taper tantrum." },
+      { q: "Rupee record low on 28 Aug 2013…", o: ["55.00", "61.20", "68.85", "74.50"], a: 2, why: "Per US dollar." },
+      { q: "About how much did the FCNR(B) window raise?", o: ["$3.4 bn", "$14 bn", "$34 bn", "$100 bn"], a: 2, why: "Under Rajan, late 2013." },
+      { q: "FPI equity outflow in 2025…", o: ["₹427 crore", "₹1.06 lakh cr", "₹1.66 lakh cr", "₹3 lakh cr"], a: 2, why: "Then a record." },
+      { q: "Which is more stable?", o: ["FPI", "FDI", "Hot money", "Short-term debt"], a: 1, why: "Hard to withdraw." },
+      { q: "FPI replaced the FII category in…", o: ["1992", "2004", "2014", "2020"], a: 2, why: "SEBI FPI Regulations, 2014." },
+      { q: "FPI selling tends to make the rupee…", o: ["Stronger", "Weaker", "Unchanged", "Fixed"], a: 1, why: "Dollar demand rises." }
+    ]
+  },
+  {
+    id: 39,
+    title: "Session 39 – ADRs, GDRs, IDRs, Masala Bonds",
+    qs: [
+      { q: "Depositary receipts listed in the US…", o: ["GDRs", "ADRs", "IDRs", "FCCBs"], a: 1, why: "American depositary receipts." },
+      { q: "First Indian company on a US exchange…", o: ["Reliance", "Infosys", "Wipro", "ICICI"], a: 1, why: "Nasdaq, 11 March 1999." },
+      { q: "DRs of a foreign company listed in India…", o: ["ADRs", "GDRs", "IDRs", "ECBs"], a: 2, why: "Indian depositary receipts." },
+      { q: "The only company to issue IDRs…", o: ["HSBC", "Citibank", "Standard Chartered", "Barclays"], a: 2, why: "June 2010." },
+      { q: "A rupee bond sold to foreign investors…", o: ["Euro bond", "Masala bond", "Samurai bond", "Yankee bond"], a: 1, why: "Masala bond." },
+      { q: "In a masala bond, currency risk is borne by…", o: ["The issuer", "The investor", "RBI", "SEBI"], a: 1, why: "Investor receives rupees." },
+      { q: "First Indian company to issue a masala bond…", o: ["NTPC", "HDFC", "NHAI", "Infosys"], a: 1, why: "July 2016." },
+      { q: "First Indian GDR was issued by…", o: ["Infosys", "Reliance", "Tata Steel", "SBI"], a: 1, why: "1992." },
+      { q: "One ADR = 2 shares at ₹1,500, $1 = ₹90: fair ADR price…", o: ["$16.67", "$33.33", "$50", "$90"], a: 1, why: "3,000 ÷ 90." },
+      { q: "Bond convertible into shares, in foreign currency…", o: ["ECB", "FCCB", "Masala bond", "G-sec"], a: 1, why: "Foreign currency convertible bond." }
+    ]
+  },
+  {
+    id: 40,
+    title: "Session 40 – FEMA, Trends and Wrap-up",
+    qs: [
+      { q: "FEMA came into force on…", o: ["1 Jan 1999", "1 June 2000", "1 Apr 2002", "12 Nov 2021"], a: 1, why: "Replacing FERA." },
+      { q: "FEMA replaced…", o: ["FERA, 1973", "SEBI Act", "RBI Act", "SARFAESI"], a: 0, why: "Control → management." },
+      { q: "FEMA violations are…", o: ["Criminal", "Civil", "Not punishable", "Tax offences only"], a: 1, why: "Penalties, not jail." },
+      { q: "Annual LRS limit per person…", o: ["$25,000", "$100,000", "$250,000", "$1 million"], a: 2, why: "Liberalised Remittance Scheme." },
+      { q: "Paying university fees abroad is a… transaction", o: ["Capital account", "Current account", "Prohibited", "FDI"], a: 1, why: "Current account." },
+      { q: "Agency that investigates FEMA violations…", o: ["CBI", "ED", "SFIO", "NIA"], a: 1, why: "Enforcement Directorate." },
+      { q: "The Hindenburg report on Adani was published on…", o: ["24 Jan 2023", "1 Feb 2023", "18 Sep 2025", "14 Feb 2018"], a: 0, why: "2023." },
+      { q: "Adani Enterprises' withdrawn share sale was about…", o: ["₹2,000 cr", "₹20,000 cr", "₹50,000 cr", "₹1 lakh cr"], a: 1, why: "FPO, Feb 2023." },
+      { q: "SEBI 2023 rule: FPIs with >50% of equity in one group must…", o: ["Sell all", "Disclose ultimate owners", "Pay a tax", "Register with RBI"], a: 1, why: "Granular disclosure." },
+      { q: "India has full convertibility on the…", o: ["Capital account", "Current account", "Both", "Neither"], a: 1, why: "Since 1994." }
+    ]
+  }
 ];
