@@ -337,4 +337,164 @@ window.BANK = [
       { q: "The auditor regulator set up in 2018 is…", o: ["ICAI", "NFRA", "SFIO", "MCA"], a: 1, why: "National Financial Reporting Authority." }
     ]
   }
+,{
+    id: 21,
+    title: "Session 21 – Commercial Banks: Retail vs Corporate",
+    qs: [
+      { q: "Banking companies are governed mainly by the…", o: ["RBI Act, 1934", "Banking Regulation Act, 1949", "Companies Act, 2013", "SEBI Act, 1992"], a: 1, why: "Banking Regulation Act, 1949." },
+      { q: "Deposit insurance cover per depositor per bank is…", o: ["₹1 lakh", "₹2 lakh", "₹5 lakh", "₹10 lakh"], a: 2, why: "DICGC cover since 2020." },
+      { q: "Which bank cannot lend?", o: ["Small finance bank", "Payments bank", "Regional rural bank", "Foreign bank"], a: 1, why: "Payments banks take deposits up to ₹2 lakh only." },
+      { q: "A home loan to a teacher is…", o: ["Corporate banking", "Retail banking", "Investment banking", "Treasury"], a: 1, why: "Individuals are retail customers." },
+      { q: "The spread between lending and deposit rates is the…", o: ["Net interest margin", "CRR", "Repo rate", "Fee income"], a: 0, why: "NIM." },
+      { q: "HDFC Ltd merged into HDFC Bank on…", o: ["1 Apr 2022", "1 Jul 2023", "1 Jan 2024", "1 Apr 2020"], a: 1, why: "1 July 2023." },
+      { q: "About how many customers does SBI serve?", o: ["5 crore", "15 crore", "53 crore", "100 crore"], a: 2, why: "About 530 million (Mar 2026)." },
+      { q: "Small finance banks' priority sector target is…", o: ["40%", "50%", "60%", "75%"], a: 3, why: "75% of adjusted net bank credit." },
+      { q: "Bank gross NPA ratio in September 2026 was about…", o: ["1.6%", "4.5%", "7.6%", "11.2%"], a: 0, why: "RBI FSR, December 2026." },
+      { q: "Selling insurance at a bank branch is a… service", o: ["Primary", "Distribution (agency)", "Credit creation", "Reserve"], a: 1, why: "Fee-earning agency/distribution." }
+    ]
+  },
+  {
+    id: 22,
+    title: "Session 22 – Credit Creation",
+    qs: [
+      { q: "With a reserve ratio of 20%, the credit multiplier is…", o: ["2", "4", "5", "20"], a: 2, why: "1 ÷ 0.20 = 5." },
+      { q: "Deposits created when a bank lends are called…", o: ["Primary deposits", "Derivative deposits", "Fixed deposits", "Demand deposits"], a: 1, why: "Active, created by lending." },
+      { q: "With ₹1,000 new deposit and 25% reserves, maximum total deposits are…", o: ["₹1,250", "₹2,500", "₹4,000", "₹25,000"], a: 2, why: "₹1,000 × 4." },
+      { q: "Which reduces credit creation?", o: ["Lower CRR", "People holding more cash", "Strong loan demand", "More bank capital"], a: 1, why: "Cash leakage." },
+      { q: "Today's CRR is…", o: ["3%", "4.5%", "10%", "18%"], a: 0, why: "3% of NDTL." },
+      { q: "The note withdrawal was announced on…", o: ["8 Nov 2016", "1 Jan 2017", "8 Nov 2017", "31 Mar 2016"], a: 0, why: "₹500 and ₹1,000 notes." },
+      { q: "Share of withdrawn notes that returned to banks…", o: ["75%", "86%", "95%", "99.3%"], a: 3, why: "RBI Annual Report 2017–18." },
+      { q: "In Nov 2016 RBI set an incremental CRR of…", o: ["10%", "25%", "50%", "100%"], a: 3, why: "On deposits gained since 16 Sep; withdrawn 10 Dec." },
+      { q: "A cut in CRR will…", o: ["Reduce lending capacity", "Increase lending capacity", "Raise SLR", "Raise repo"], a: 1, why: "Bigger multiplier." },
+      { q: "In one line, credit creation means…", o: ["Deposits create loans only", "Loans create deposits", "RBI prints notes", "Banks sell bonds"], a: 1, why: "Loans create deposits." }
+    ]
+  },
+  {
+    id: 23,
+    title: "Session 23 – NPAs and the IBC",
+    qs: [
+      { q: "A loan becomes an NPA when overdue for more than…", o: ["30 days", "60 days", "90 days", "180 days"], a: 2, why: "90 days." },
+      { q: "An account overdue 61–90 days is…", o: ["SMA-0", "SMA-1", "SMA-2", "Substandard"], a: 2, why: "SMA-2." },
+      { q: "Provision on a substandard asset is…", o: ["0.4%", "15%", "40%", "100%"], a: 1, why: "15%." },
+      { q: "An NPA for over 12 months becomes…", o: ["Standard", "Substandard", "Doubtful", "SMA-2"], a: 2, why: "Doubtful." },
+      { q: "The IBC was enacted in…", o: ["2002", "2010", "2016", "2020"], a: 2, why: "Insolvency and Bankruptcy Code, 2016." },
+      { q: "IBC cases are filed at the…", o: ["DRT", "NCLT", "SAT", "High Court"], a: 1, why: "National Company Law Tribunal." },
+      { q: "Seizing security without a court is allowed by…", o: ["IBC", "SARFAESI Act", "FEMA", "DICGC Act"], a: 1, why: "SARFAESI Act, 2002." },
+      { q: "“Twin balance sheet” was named in the…", o: ["Economic Survey 2016–17", "Union Budget 2020", "Narasimham Report", "RBI FSR 2026"], a: 0, why: "Stressed firms plus stressed banks." },
+      { q: "Kingfisher Airlines stopped flying in…", o: ["2008", "2010", "2012", "2016"], a: 2, why: "October 2012." },
+      { q: "Net NPA equals…", o: ["Gross NPA + provisions", "Gross NPA – provisions", "Loans – deposits", "Capital – NPA"], a: 1, why: "Net of provisions." }
+    ]
+  },
+  {
+    id: 24,
+    title: "Session 24 – Basel Norms and Capital Adequacy",
+    qs: [
+      { q: "Basel I minimum capital ratio was…", o: ["4%", "8%", "9%", "11.5%"], a: 1, why: "1988." },
+      { q: "RBI minimum CRAR before buffers is…", o: ["8%", "9%", "10.5%", "12%"], a: 1, why: "Stricter than Basel's 8%." },
+      { q: "The capital conservation buffer is…", o: ["1%", "2.5%", "3.5%", "5.5%"], a: 1, why: "Takes the total to 11.5%." },
+      { q: "Minimum CET1 in India is…", o: ["4.5%", "5.5%", "7%", "9%"], a: 1, why: "5.5%." },
+      { q: "Basel II's Pillar 3 is about…", o: ["Minimum capital", "Supervisory review", "Market discipline/disclosure", "Liquidity"], a: 2, why: "Public disclosure." },
+      { q: "Risk weight on government bonds is…", o: ["0%", "20%", "50%", "100%"], a: 0, why: "Sovereign in own currency." },
+      { q: "Ratio that ignores risk weights…", o: ["CRAR", "Leverage ratio", "LCR", "NSFR"], a: 1, why: "Tier 1 ÷ total exposure." },
+      { q: "LCR covers stress over…", o: ["1 day", "30 days", "1 year", "5 years"], a: 1, why: "30 days." },
+      { q: "Lehman Brothers filed for bankruptcy on…", o: ["15 Sep 2008", "10 Mar 2023", "14 Mar 2008", "1 Jan 2009"], a: 0, why: "About $639 billion of assets." },
+      { q: "Capital ₹60, risk-weighted assets ₹440: CRAR ≈", o: ["6%", "10.2%", "13.6%", "16.4%"], a: 2, why: "60 ÷ 440." }
+    ]
+  },
+  {
+    id: 25,
+    title: "Session 25 – CRR, SLR and PCA",
+    qs: [
+      { q: "Current SLR is…", o: ["3%", "9%", "18%", "25%"], a: 2, why: "18% of NDTL." },
+      { q: "CRR is kept…", o: ["With the bank", "With RBI", "With SEBI", "In gold"], a: 1, why: "Cash with RBI, no interest." },
+      { q: "SLR is prescribed under…", o: ["RBI Act Sec 42", "BR Act Sec 24", "IBC", "FEMA"], a: 1, why: "Banking Regulation Act, 1949." },
+      { q: "NDTL ₹10,000 crore, CRR 3%: reserve with RBI is…", o: ["₹30 crore", "₹300 crore", "₹1,800 crore", "₹3,000 crore"], a: 1, why: "3% of ₹10,000 crore." },
+      { q: "The revised PCA framework applied from…", o: ["1 Apr 2017", "1 Jan 2022", "1 Apr 2020", "1 Jan 2025"], a: 1, why: "1 January 2022." },
+      { q: "Which is NOT a PCA indicator?", o: ["Capital", "Net NPA", "Leverage", "Share price"], a: 3, why: "Capital, asset quality, leverage." },
+      { q: "Yes Bank's withdrawal cap was…", o: ["₹1,000", "₹10,000", "₹50,000", "₹1 lakh"], a: 2, why: "5 March 2020." },
+      { q: "SBI invested in Yes Bank…", o: ["₹2,500 crore", "₹7,250 crore", "₹10,000 crore", "₹24,000 crore"], a: 1, why: "March 2020." },
+      { q: "Which Yes Bank investors were wiped out?", o: ["Depositors", "AT1 bondholders", "SBI", "RBI"], a: 1, why: "About ₹8,415 crore written down." },
+      { q: "A moratorium on a bank is imposed under…", o: ["BR Act Sec 45", "RBI Act Sec 42", "IBC Sec 7", "SEBI Act Sec 11"], a: 0, why: "Section 45, Banking Regulation Act." }
+    ]
+  },
+  {
+    id: 26,
+    title: "Session 26 – Types of Bank Loans",
+    qs: [
+      { q: "Interest is charged only on the amount used in a…", o: ["Term loan", "Cash credit", "Demand loan", "Bank guarantee"], a: 1, why: "Cash credit." },
+      { q: "Machines used for 7 years are best financed by a…", o: ["Overdraft", "Term loan", "Credit card", "Call loan"], a: 1, why: "Match term to asset life." },
+      { q: "Bank holds the gold in a…", o: ["Pledge", "Hypothecation", "Mortgage", "Lien"], a: 0, why: "Possession with the lender." },
+      { q: "Vehicle stays with the borrower, bank has a charge:", o: ["Pledge", "Hypothecation", "Lien", "Assignment"], a: 1, why: "Hypothecation." },
+      { q: "A letter of credit is…", o: ["Fund-based", "Non-fund-based", "A term loan", "A deposit"], a: 1, why: "A promise to pay." },
+      { q: "Total priority sector target for domestic banks is…", o: ["18%", "25%", "40%", "75%"], a: 2, why: "40% of ANBC." },
+      { q: "Agriculture sub-target is…", o: ["7.5%", "12%", "18%", "40%"], a: 2, why: "18%." },
+      { q: "MUDRA Kishore loans go up to…", o: ["₹50,000", "₹5 lakh", "₹10 lakh", "₹20 lakh"], a: 1, why: "Shishu, Kishore, Tarun, Tarun Plus." },
+      { q: "The step after sanction is…", o: ["Appraisal", "Documentation", "Application", "Monitoring"], a: 1, why: "Then disbursement." },
+      { q: "A loan repayable whenever the bank asks is a…", o: ["Term loan", "Demand loan", "Cash credit", "Bill"], a: 1, why: "Demand loan." }
+    ]
+  },
+  {
+    id: 27,
+    title: "Session 27 – Credit Analysis",
+    qs: [
+      { q: "The C that measures cash flow to repay is…", o: ["Character", "Capacity", "Capital", "Collateral"], a: 1, why: "Capacity." },
+      { q: "DSCR for profit 30, depreciation 10, interest 20, instalments 20:", o: ["1.0", "1.25", "1.5", "2.0"], a: 2, why: "60 ÷ 40." },
+      { q: "Usual minimum DSCR banks look for…", o: ["0.5", "1.0", "1.25", "3.0"], a: 2, why: "1.25 to 2." },
+      { q: "Current ratio = ", o: ["Debt ÷ equity", "Current assets ÷ current liabilities", "EBIT ÷ interest", "Sales ÷ assets"], a: 1, why: "Liquidity ratio." },
+      { q: "Indian credit scores range from…", o: ["0–100", "300–900", "1–10", "500–1000"], a: 1, why: "CIBIL-style scores." },
+      { q: "RBI's database of large borrowers is…", o: ["CIBIL", "CRILC", "SCORES", "TReDS"], a: 1, why: "Central Repository of Information on Large Credits." },
+      { q: "ABG Shipyard's alleged fraud was…", o: ["₹2,468 crore", "₹9,000 crore", "₹13,000 crore", "₹22,842 crore"], a: 3, why: "CBI's biggest bank fraud case." },
+      { q: "How many lenders were in ABG's consortium?", o: ["5", "17", "28", "44"], a: 2, why: "28 banks and institutions." },
+      { q: "Who did ABG's forensic audit?", o: ["Deloitte", "Ernst & Young", "KPMG", "PwC"], a: 1, why: "Covering 2012–2017." },
+      { q: "Scoring models suit…", o: ["Large complex corporate loans", "Many small retail loans", "Sovereign loans", "Project finance"], a: 1, why: "Fast and consistent." }
+    ]
+  },
+  {
+    id: 28,
+    title: "Session 28 – Asset Liability Management",
+    qs: [
+      { q: "ALM in a bank is run by the…", o: ["Audit committee", "ALCO", "RBI", "Board of SEBI"], a: 1, why: "Asset Liability Committee." },
+      { q: "Risk of not paying depositors on time is…", o: ["Credit risk", "Liquidity risk", "Market risk", "Operational risk"], a: 1, why: "Liquidity risk." },
+      { q: "Repricing assets 200, liabilities 300: gap =", o: ["+100", "–100", "+500", "0"], a: 1, why: "200 – 300." },
+      { q: "With a negative gap, a rate rise will…", o: ["Raise NII", "Cut NII", "Not matter", "Raise CRR"], a: 1, why: "Liabilities reprice faster." },
+      { q: "Duration measures…", o: ["Loan tenure", "Bond price sensitivity to rates", "Credit score", "Liquidity"], a: 1, why: "Approximate % price change per 1 point." },
+      { q: "Bonds held to maturity hide…", o: ["Coupons", "Unrealised price losses", "Taxes", "Dividends"], a: 1, why: "Not marked to market." },
+      { q: "SVB was closed on…", o: ["15 Sep 2008", "10 Mar 2023", "5 Mar 2020", "1 Jan 2023"], a: 1, why: "After a $42 billion run." },
+      { q: "SVB customers tried to withdraw in one day…", o: ["$4.2 bn", "$18 bn", "$42 bn", "$209 bn"], a: 2, why: "9 March 2023." },
+      { q: "Share of SVB deposits that were uninsured…", o: ["~20%", "~50%", "~70%", "~94%"], a: 3, why: "Fed review, 2023." },
+      { q: "Basel III ratio for stable funding over one year…", o: ["LCR", "NSFR", "CRAR", "SLR"], a: 1, why: "Net stable funding ratio." }
+    ]
+  },
+  {
+    id: 29,
+    title: "Session 29 – CAMEL and CAMPARI",
+    qs: [
+      { q: "The M in CAMEL stands for…", o: ["Margin", "Management", "Market", "Money"], a: 1, why: "Management." },
+      { q: "The S in CAMELS stands for…", o: ["Solvency", "Sensitivity to market risk", "Security", "Size"], a: 1, why: "Added later." },
+      { q: "CAMEL ratings run from…", o: ["1 strong – 5 weak", "1 weak – 5 strong", "A–F", "0–100"], a: 0, why: "1 is best." },
+      { q: "CAMPARI is used to appraise…", o: ["Banks", "Borrowers", "Regulators", "Bonds"], a: 1, why: "Loan appraisal." },
+      { q: "The I in CAMPARI is…", o: ["Interest", "Insurance", "Income", "Inspection"], a: 1, why: "Security or cover." },
+      { q: "The P in CAMPARI is…", o: ["Profit", "Purpose", "Pledge", "Provision"], a: 1, why: "Use of the money." },
+      { q: "PMC Bank's exposure to HDIL was about…", o: ["₹440 crore", "₹1,000 crore", "₹6,500 crore", "₹11,617 crore"], a: 2, why: "About 73% of loans." },
+      { q: "How many dummy accounts hid HDIL's loans?", o: ["44", "2,104", "21,049", "2,10,490"], a: 2, why: "Replacing 44 real accounts." },
+      { q: "PMC Bank merged into…", o: ["SBI", "Unity Small Finance Bank", "AU SFB", "Yes Bank"], a: 1, why: "25 January 2022." },
+      { q: "Return on assets is a measure of CAMEL's…", o: ["Capital", "Asset quality", "Earnings", "Liquidity"], a: 2, why: "Earnings." }
+    ]
+  },
+  {
+    id: 30,
+    title: "Session 30 – Off-Balance Sheet Items",
+    qs: [
+      { q: "OBS items appear in accounts as…", o: ["Assets", "Contingent liabilities", "Equity", "Reserves"], a: 1, why: "In notes to accounts." },
+      { q: "A bank's promise to pay a seller against documents is a…", o: ["Guarantee", "Letter of credit", "Swap", "Bill"], a: 1, why: "Letter of credit." },
+      { q: "Credit conversion factor for a performance guarantee…", o: ["0%", "20%", "50%", "100%"], a: 2, why: "50%." },
+      { q: "Financial guarantees carry a conversion factor of…", o: ["20%", "50%", "75%", "100%"], a: 3, why: "Treated like a loan." },
+      { q: "RBI discontinued LoUs for trade credit on…", o: ["14 Feb 2018", "13 Mar 2018", "1 Apr 2019", "5 Mar 2020"], a: 1, why: "After the PNB fraud." },
+      { q: "PNB's fraud was centred at…", o: ["Nariman Point", "Brady House, Mumbai", "Connaught Place", "Ludhiana"], a: 1, why: "One branch." },
+      { q: "The messaging system misused at PNB was…", o: ["NEFT", "SWIFT", "UPI", "RTGS"], a: 1, why: "Not linked to core banking." },
+      { q: "PNB's total fraud grew to about…", o: ["₹1,300 crore", "₹6,500 crore", "₹13,000 crore", "₹22,842 crore"], a: 2, why: "Initially ₹11,400 crore." },
+      { q: "Nirav Modi was arrested in London in…", o: ["2018", "2019", "2021", "2026"], a: 1, why: "19 March 2019." },
+      { q: "₹100 cr performance guarantee, 100% risk weight, 11.5% capital:", o: ["₹1.15 cr", "₹5.75 cr", "₹11.5 cr", "₹50 cr"], a: 1, why: "100 × 50% × 11.5%." }
+    ]
+  }
 ];
