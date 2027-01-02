@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What Is an Audit? – Session 1 | Auditing lecture slides</title><meta name="description" content="What Is an Audit?: Session 1 lecture slides for Principles and Practices of Auditing – the story &quot;The audit that saw nothing&quot;, learning outcomes and key takeaways. By Dr S.S. Jagirdar."><link rel="canonical" href="https://drsharneetjagirdar.github.io/audit-slides/session-1.html"><meta property="og:title" content="What Is an Audit? – Session 1 | Auditing lecture slides"><meta property="og:description" content="What Is an Audit?: Session 1 lecture slides for Principles and Practices of Auditing – the story &quot;The audit that saw nothing&quot;, learning outcomes and key takeaways. By Dr S.S. Jagirdar."><meta property="og:url" content="https://drsharneetjagirdar.github.io/audit-slides/session-1.html"><meta property="og:type" content="website"><link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eceef2);--soft:light-dark(#4b5160,#b3b9c6);--blue:light-dark(#0b4f8a,#8fc3f2);--red:light-dark(#c1121f,#ff8a8f);--line:light-dark(#d5d9e0,#303743);--panel:light-dark(#f4f6f9,#171c24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Literata,Georgia,serif;overflow-x:clip}
+header,main,footer>div{max-width:1240px;margin:auto;padding:20px max(4vw,16px)}
+a{color:var(--blue);text-underline-offset:3px}
+.crumb{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.crumb a{padding:8px 0}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.08;margin:6px 0 10px;font-weight:600}
+h2{font-size:24px;line-height:1.2;margin:40px 0 8px;font-weight:600;color:var(--blue)}
+p{margin:8px 0;max-width:70ch}.soft{color:var(--soft)}.red{color:var(--red)}
+.viewer{max-width:calc((100svh - 110px)*16/9);margin:0 auto;position:relative;background:#111;border-radius:6px;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:16/9}
+.slide img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+.shield{position:absolute;inset:0}
+.bar{max-width:calc((100svh - 110px)*16/9);margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 0;flex-wrap:wrap}
+.bar button{font:15px Literata,Georgia,serif;min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--blue);background:none;color:var(--blue);border-radius:4px;cursor:pointer}
+.bar button:hover{background:var(--blue);color:var(--bg)}.bar .count{font-variant-numeric:tabular-nums;margin-right:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.viewer:fullscreen{display:flex;align-items:center;border-radius:0}.viewer:fullscreen .track{width:100%}
+.story{border-left:4px solid var(--red);padding:4px 0 4px 16px;margin:14px 0}
+.story b{font-size:20px;display:block;line-height:1.3}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 5vw}
+ul.lo{padding-left:20px;margin:6px 0}ul.lo li{margin:5px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}td{border-top:1px solid var(--line);padding:8px 10px 8px 0;vertical-align:top}td:first-child{font-weight:600;width:34%}
+ol.titles{columns:2;column-gap:5vw;padding-left:24px;color:var(--soft);font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:36px;padding-top:16px;border-top:1px solid var(--line)}
+.units li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.units{list-style:none;margin:0;padding:0}.units .n{color:var(--red);font-size:20px;line-height:1.3}
+.units h3{margin:0;font-size:18px;line-height:1.35;font-weight:600}.units p{margin:2px 0;color:var(--soft);font-size:15px}
+footer{background:light-dark(#0b4f8a,#0a2f52);color:#fff;margin-top:56px;font-size:15px}footer a{color:#fff}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}ol.titles{columns:1}td:first-child{width:40%}}
+@media print{.viewer,.bar{display:none}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Session 1: What Is an Audit?", "description": "What Is an Audit?: Session 1 lecture slides for Principles and Practices of Auditing – the story \"The audit that saw nothing\", learning outcomes and key takeaways. By Dr S.S. Jagirdar.", "url": "https://drsharneetjagirdar.github.io/audit-slides/session-1.html", "learningResourceType": "Presentation", "educationalLevel": "Undergraduate", "inLanguage": "en", "author": {"@type": "Person", "name": "Sharneet Singh Jagirdar", "honorificPrefix": "Dr", "url": "https://drsharneetjagirdar.github.io/"}, "isPartOf": {"@type": "Course", "name": "TB3401 Principles and Practices of Auditing", "provider": {"@type": "CollegeOrUniversity", "name": "Thapar Institute of Engineering and Technology"}}, "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/", "isAccessibleForFree": true, "teaches": ["Define auditing and explain its nature", "State the objective of an audit under Standard on Auditing (SA) 200", "Explain reasonable assurance and why audits are not guarantees", "Describe true and fair view", "Explain who needs an audit and why", "Use Satyam to see what happens when an audit fails"]}</script></head><body>
+<header><nav class="crumb"><a href="/">Dr S.S. Jagirdar</a><a href="/audit-slides/">Principles and Practices of Auditing</a></nav><p class="red">Session 1</p><h1>What Is an Audit?</h1>
+<div class="story"><span class="soft">HYDERABAD · 7 JANUARY 2009</span><b>The audit that saw nothing</b><span>Satyam Computer Services’ chairman confesses that ₹5,040 crore of the company’s cash did not exist. For years, its auditor had signed clean reports.</span></div>
+</header><main>
+<div class="viewer" aria-label="Lecture slides"><div class="track">
+<div class="slide"><img src="img/s1-01.webp" alt="Slide 1: Title slide" width="1280" height="720" draggable="false"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-02.webp" alt="Slide 2: The Story" width="1280" height="720" draggable="false"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-03.webp" alt="Slide 3: LEARNING OUTCOMES" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-04.webp" alt="Slide 4: What Would You Do?" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-05.webp" alt="Slide 5: What Is an Audit?" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-06.webp" alt="Slide 6: Objectives of an Audit (SA 200)" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-07.webp" alt="Slide 7: Reasonable vs Absolute Assurance" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-08.webp" alt="Slide 8: True and Fair View" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-09.webp" alt="Slide 9: Your Turn" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-10.webp" alt="Slide 10: Who Relies on an Audit?" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-11.webp" alt="Slide 11: The Audit in Five Steps" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-12.webp" alt="Slide 12: Exhibit: The Bank Certificate" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-13.webp" alt="Slide 13: Satyam in Numbers" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-14.webp" alt="Slide 14: Debate" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-15.webp" alt="Slide 15: What an Audit Is Not" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-16.webp" alt="Slide 16: Case: Satyam Computer Services" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-17.webp" alt="Slide 17: The Missed Warnings" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-18.webp" alt="Slide 18: Quick Check" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-19.webp" alt="Slide 19: Key Takeaways" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-20.webp" alt="Slide 20: Before Next Class" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+<div class="slide"><img src="img/s1-21.webp" alt="Slide 21: Fastest Finger First" width="1280" height="720" draggable="false" loading="lazy"><div class="shield"></div></div>
+</div></div><div class="bar"><span class="count" aria-live="polite"></span><button id="prev" type="button" aria-label="Previous slide">←</button><button id="next" type="button" aria-label="Next slide">→</button><button id="full" type="button">Full screen</button></div>
+<p class="soft">Use the arrow keys or swipe. The quiz on the last slide runs live in class.</p>
+<div class="cols">
+<section><h2>Learning outcomes</h2><ul class="lo"><li>Define auditing and explain its nature</li><li>State the objective of an audit under Standard on Auditing (SA) 200</li><li>Explain reasonable assurance and why audits are not guarantees</li><li>Describe true and fair view</li><li>Explain who needs an audit and why</li><li>Use Satyam to see what happens when an audit fails</li></ul></section>
+<section><h2>Key takeaways</h2><table><tr><td>Audit</td><td>Independent examination leading to an opinion</td></tr><tr><td>SA 200</td><td>Reasonable assurance; opinion; report</td></tr><tr><td>Assurance</td><td>Reasonable, never absolute</td></tr><tr><td>True and fair</td><td>Correct, unbiased, adequately disclosed</td></tr><tr><td>Users</td><td>Owners, lenders, government, employees</td></tr><tr><td>Satyam lesson</td><td>Control your own evidence</td></tr></table></section>
+</div>
+<h2>In this session</h2><ol class="titles"><li>Title slide</li><li>The Story</li><li>LEARNING OUTCOMES</li><li>What Would You Do?</li><li>What Is an Audit?</li><li>Objectives of an Audit (SA 200)</li><li>Reasonable vs Absolute Assurance</li><li>True and Fair View</li><li>Your Turn</li><li>Who Relies on an Audit?</li><li>The Audit in Five Steps</li><li>Exhibit: The Bank Certificate</li><li>Satyam in Numbers</li><li>Debate</li><li>What an Audit Is Not</li><li>Case: Satyam Computer Services</li><li>The Missed Warnings</li><li>Quick Check</li><li>Key Takeaways</li><li>Before Next Class</li><li>Fastest Finger First</li></ol>
+<div class="pager"><span></span><a href="session-2.html">Session 2 →</a></div></main><footer><div><p>Slides © Dr S.S. Jagirdar. Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: view and share with credit; no commercial use; no edited versions.</p><p><a href="/">drsharneetjagirdar.github.io</a> · <a href="/audit-slides/">All sessions</a> · <a href="/audit-quiz/">Audit Fastest Finger quiz</a></p><p>Prepared with reference to the ICAI Intermediate study material (Paper 5, Auditing and Ethics) and the Standards on Auditing. All text, examples and cases are the author’s own; no ICAI content is reproduced.</p></div></footer><script>
+{const v=document.querySelector('.viewer'),t=v.querySelector('.track'),s=[...t.children],c=document.querySelector('.count');
+const cur=()=>Math.round(t.scrollLeft/t.clientWidth);
+const go=i=>{i=Math.max(0,Math.min(s.length-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})};
+const upd=()=>{c.textContent='Slide '+(cur()+1)+' of '+s.length};
+t.addEventListener('scroll',()=>requestAnimationFrame(upd));upd();
+document.getElementById('prev').onclick=()=>go(cur()-1);document.getElementById('next').onclick=()=>go(cur()+1);
+document.getElementById('full').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():v.requestFullscreen()}catch(e){}};
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur()+1);if(e.key==='ArrowLeft')go(cur()-1)});
+v.addEventListener('contextmenu',e=>e.preventDefault());v.addEventListener('dragstart',e=>e.preventDefault());
+addEventListener('resize',()=>{const i=cur();t.scrollLeft=i*t.clientWidth});}
+</script></body></html>
