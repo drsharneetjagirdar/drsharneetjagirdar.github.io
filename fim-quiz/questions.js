@@ -2,6 +2,22 @@
 // a = index of the correct option (0 = A, 1 = B, 2 = C, 3 = D).
 window.BANK = [
   {
+    id: 0,
+    title: 'Session 0 – Warm-up',
+    qs: [
+      { q: 'What does UPI stand for?', o: ['Universal Payment Interface', 'Unified Payments Interface', 'United Payments of India', 'Unified Pay Instrument'], a: 1, why: 'Unified Payments Interface, run by NPCI.' },
+      { q: 'Which institution is India’s central bank?', o: ['State Bank of India', 'Reserve Bank of India', 'SEBI', 'Ministry of Finance'], a: 1, why: 'The RBI – India’s central bank.' },
+      { q: 'Which regulator oversees India’s stock markets?', o: ['RBI', 'IRDAI', 'SEBI', 'PFRDA'], a: 2, why: 'Securities and Exchange Board of India.' },
+      { q: 'The Sensex is the benchmark index of which exchange?', o: ['NSE', 'BSE', 'MCX', 'NASDAQ'], a: 1, why: 'BSE, Asia’s oldest stock exchange.' },
+      { q: 'The Nifty 50 belongs to which exchange?', o: ['NSE', 'BSE', 'MCX', 'NYSE'], a: 0, why: 'National Stock Exchange of India.' },
+      { q: 'In which year was the RBI established?', o: ['1935', '1947', '1950', '1969'], a: 0, why: '1 April 1935, under the RBI Act, 1934.' },
+      { q: 'Where is the RBI’s central office?', o: ['New Delhi', 'Kolkata', 'Mumbai', 'Chennai'], a: 2, why: 'Mumbai – it moved from Kolkata in 1937.' },
+      { q: 'A “bull market” is one where prices are…', o: ['Falling', 'Rising', 'Flat', 'Frozen by the regulator'], a: 1, why: 'Bulls charge upward; bears swipe down.' },
+      { q: 'Which of these is NOT a bank?', o: ['SBI', 'HDFC Bank', 'LIC', 'ICICI Bank'], a: 2, why: 'LIC is a life insurer.' },
+      { q: 'Whose signature is on Indian currency notes (other than ₹1)?', o: ['Prime Minister', 'Finance Minister', 'RBI Governor', 'President'], a: 2, why: 'The RBI Governor – ₹1 notes carry the Finance Secretary’s signature.' }
+    ]
+  },
+  {
     id: 1,
     title: 'Session 1 – Why a Financial System?',
     qs: [
