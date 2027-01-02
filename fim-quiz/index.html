@@ -5,12 +5,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion – a classroom game show
-   IDEA TV quiz buzzer board in Thapar maroon
+   IDEA TV quiz buzzer board in Thapar brand colours
    PICTURE the live question board: big options, draining timer bar, team chips lighting up
-   COLOUR maroon #7b1428 ground, white ink, amber #f4b400 accent, four option colours
+   COLOUR Thapar Maroon #931B1E ground, white ink, Thapar Cream #FFF8E9 accent, options in Red, Black, Cream, Maroon
    TYPE Schibsted Grotesk 800 + 500
    LAYOUT projector: question top, 2x2 options, team strip below; phone: four full-width buttons */
-:root{--m:#7b1428;--md:#5a0e1d;--ink:#fff;--am:#f4b400;--c0:#e8573f;--c1:#2a7de1;--c2:#f4b400;--c3:#1f9d62;--soft:rgba(255,255,255,.72)}
+:root{--m:#931B1E;--md:rgba(0,0,0,.28);--ink:#fff;--am:#FFF8E9;--red:#FC0000;--c0:#FC0000;--c1:#000;--c2:#FFF8E9;--c3:#931B1E;--soft:rgba(255,255,255,.78)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--m);color:var(--ink);font:500 17px/1.45 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
@@ -20,7 +20,7 @@ h2{font-weight:800;font-size:clamp(22px,3vw,36px);line-height:1.1;margin:0 0 12p
 .sub{color:var(--soft)}
 button,select,input{font:inherit;border-radius:12px;border:0}
 button{cursor:pointer;background:#fff;color:var(--md);font-weight:700;padding:12px 20px;min-height:48px}
-button.am{background:var(--am);color:#221}
+button.am{background:var(--am);color:#000}
 button.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
 button:disabled{opacity:.45;cursor:default}
 input,select{padding:12px 14px;background:#fff;color:#111;border:2px solid transparent;width:100%;font-size:18px}
@@ -33,27 +33,29 @@ label{display:block;font-weight:700;margin:14px 0 6px}
 .big{font-size:clamp(40px,9vw,110px);font-weight:800;letter-spacing:.06em;line-height:1}
 .teams{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chip{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-weight:700}
-.chip.on{background:var(--am);color:#221}
+.chip.on{background:var(--am);color:#000}
 .chip button{min-height:30px;padding:2px 10px;margin-left:6px;font-size:14px}
 .q{font-size:clamp(24px,3.6vw,46px);font-weight:800;line-height:1.15;margin:8px 0 18px}
 .opt{border-radius:16px;padding:18px 20px;font-size:clamp(18px,2.4vw,30px);font-weight:700;display:flex;gap:14px;align-items:center;color:#fff;text-align:left;min-height:84px}
 .opt b{background:rgba(0,0,0,.22);border-radius:10px;padding:2px 12px}
-.o0{background:var(--c0)}.o1{background:var(--c1)}.o2{background:var(--c2);color:#221}.o3{background:var(--c3)}
+.o0{background:var(--c0)}.o1{background:var(--c1)}.o2{background:var(--c2);color:#000}.o3{background:var(--c3);box-shadow:inset 0 0 0 3px var(--am)}
 .opt.dim{opacity:.25}.opt.win{outline:6px solid #fff}
 .bar{height:12px;background:rgba(255,255,255,.18);border-radius:8px;overflow:hidden;margin:6px 0 16px}
-.bar i{display:block;height:100%;background:var(--am);width:100%}
+.bar i{display:block;height:100%;background:var(--red);width:100%}
 .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
 .board{width:100%;border-collapse:collapse;font-size:clamp(18px,2.2vw,28px)}
 .board td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.18)}
 .board td:last-child{text-align:right;font-weight:800;white-space:nowrap}
 .board tr:first-child td{color:var(--am)}
-.fast{background:var(--am);color:#221;border-radius:16px;padding:14px 18px;font-weight:800;font-size:clamp(18px,2.4vw,30px);margin:14px 0}
+.fast{background:var(--am);color:#000;border-radius:16px;padding:14px 18px;font-weight:800;font-size:clamp(18px,2.4vw,30px);margin:14px 0}
 .why{color:var(--soft);margin-top:10px}
 .phone .opt{width:100%;min-height:clamp(70px,17vh,140px);justify-content:flex-start;font-size:18px;line-height:1.2}
 .phone .grid2{grid-template-columns:1fr 1fr}
 .msg{font-size:clamp(22px,6vw,34px);font-weight:800;text-align:center;margin:auto 0}
 .small{font-size:14px;color:var(--soft)}
 #qrbox{background:#fff;padding:12px;border-radius:14px;width:max-content}
+.brand{background:var(--am);border-radius:14px;padding:10px 16px;display:flex;gap:22px;align-items:center;width:max-content;max-width:100%;margin-bottom:18px}
+.brand img{height:56px;width:auto}
 .lobby{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:start}
 @media(max-width:700px){.lobby{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.phone .grid2{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none!important}}
@@ -71,11 +73,12 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const L = ['A','B','C','D'];
 const params = new URLSearchParams(location.search);
 const baseUrl = location.origin + location.pathname;
+const BRAND = '<div class="brand"><img src="tiet-logo.png" alt="Thapar Institute of Engineering and Technology"><img src="tslas-logo.png" alt="Thapar School of Liberal Arts and Sciences"></div>';
 
 /* ---------- HOME ---------- */
 function home(){
   if (params.get('room')) return joinForm(params.get('room'));
-  app.innerHTML = `<h1>FIM Fastest Finger</h1>
+  app.innerHTML = `${BRAND}<h1>FIM Fastest Finger</h1>
   <p class="sub">TM3438 Financial Institutions and Markets · team quiz</p>
   <div class="home">
     <div class="card"><h2>I’m a team</h2><p class="sub">Join from your phone with the room code on the projector.</p>
@@ -171,7 +174,7 @@ function host(bi, manual){
     const head = `<div class="top"><span class="sub">${esc(bank.title)}${manual?' · manual mode':' · room '+code}</span><span class="row"><button class="ghost" id="fs">Full screen</button></span></div>`;
     if (S.phase === 'lobby'){
       const url = baseUrl + '?room=' + code;
-      app.innerHTML = head + `<div class="lobby" style="margin-top:18px"><div>
+      app.innerHTML = head + `<div class="lobby" style="margin-top:18px"><div>${BRAND}
         <h1>${manual ? 'Add your teams' : 'Join the game'}</h1>
         ${manual ? `<div class="row"><input id="tn" placeholder="Team name" maxlength="24" style="max-width:340px"><button class="am" id="add">Add team</button></div>`
         : `<p class="sub">Open <b>${esc(baseUrl.replace(/^https?:\/\//,''))}</b> → Join a game</p><div class="big">${peer && peer.open ? code : '····'}</div>`}
