@@ -177,4 +177,164 @@ window.BANK = [
       { q: "Who exposed the 1992 securities scam?", o: ["RBI", "A journalist’s report", "SEBI", "CBI"], a: 1, why: "Sucheta Dalal’s April 1992 report." }
     ]
   }
+,{
+    id: 11,
+    title: "Session 11 – SEBI: Origin, Role and Powers",
+    qs: [
+      { q: "SEBI was first set up (without statutory powers) in…", o: ["1982", "1988", "1992", "1996"], a: 1, why: "12 April 1988, by government resolution." },
+      { q: "SEBI got statutory powers under the SEBI Act of…", o: ["1988", "1991", "1992", "1999"], a: 2, why: "SEBI Act, 1992." },
+      { q: "Which body did the SEBI Act's arrival abolish?", o: ["Controller of Capital Issues", "Forward Markets Commission", "UTI", "IDBI"], a: 0, why: "Capital issue controls ended in 1992." },
+      { q: "SEBI's orders are first appealed to…", o: ["High Court", "RBI", "Securities Appellate Tribunal", "Finance Ministry"], a: 2, why: "SAT, then the Supreme Court." },
+      { q: "SEBI hearing a case and fining a broker uses its… power", o: ["Legislative", "Executive", "Quasi-judicial", "Advisory"], a: 2, why: "It judges breaches of its own rules." },
+      { q: "Forcing a wrongdoer to hand back illegal gains is called…", o: ["Debarment", "Disgorgement", "Adjudication", "Attachment"], a: 1, why: "Disgorgement." },
+      { q: "The Forward Markets Commission merged into SEBI in…", o: ["2008", "2012", "2015", "2019"], a: 2, why: "Commodity markets moved under SEBI in 2015." },
+      { q: "The 1992 scam diverted money from…", o: ["Mutual funds", "Banks", "Insurance companies", "Foreign investors"], a: 1, why: "Through ready forward deals and bank receipts." },
+      { q: "The Sensex peaked in April 1992 at about…", o: ["1,000", "2,529", "4,467", "6,000"], a: 2, why: "Then fell to about 2,529 by August." },
+      { q: "SEBI's head office is in…", o: ["New Delhi", "Mumbai", "Kolkata", "Chennai"], a: 1, why: "Mumbai." }
+    ]
+  },
+  {
+    id: 12,
+    title: "Session 12 – Investor Protection",
+    qs: [
+      { q: "ASBA means IPO money…", o: ["Goes to the company at once", "Stays blocked in your account until allotment", "Is held by SEBI", "Is paid in cash"], a: 1, why: "Application Supported by Blocked Amount." },
+      { q: "SEBI's online complaint system is called…", o: ["SCORES", "SMART", "TReDS", "NACH"], a: 0, why: "SEBI Complaints Redress System, 2011." },
+      { q: "SEBI's approach to new issues is mainly…", o: ["Merit-based", "Disclosure-based", "Price-fixing", "Lottery-based"], a: 1, why: "Investors judge; SEBI ensures disclosure." },
+      { q: "Sahara was ordered to refund about…", o: ["₹2,400 crore", "₹24,029 crore", "₹50,000 crore", "₹5,000 crore"], a: 1, why: "Supreme Court, 31 Aug 2012." },
+      { q: "Interest ordered on the Sahara refund was…", o: ["6%", "10%", "15%", "18%"], a: 2, why: "15% a year." },
+      { q: "Sahara raised money through…", o: ["Equity shares", "OFCDs", "Fixed deposits", "Mutual funds"], a: 1, why: "Optionally fully convertible debentures." },
+      { q: "If your broker goes bankrupt, your shares are safe because they are in…", o: ["The broker's account", "Your demat account", "The exchange's vault", "SEBI's custody"], a: 1, why: "Demat holdings are yours." },
+      { q: "Which fund compensates investors when a broker defaults?", o: ["Exchange Investor Protection Fund", "DICGC", "PMJDY", "NPS"], a: 0, why: "Each exchange keeps one." },
+      { q: "Unclaimed dividends go to…", o: ["RBI", "IEPF", "SEBI", "The company forever"], a: 1, why: "Investor Education and Protection Fund." },
+      { q: "A red flag for a scheme is…", o: ["SEBI registration", "Guaranteed high returns", "Audited accounts", "Online KYC"], a: 1, why: "No real investment guarantees high returns with no risk." }
+    ]
+  },
+  {
+    id: 13,
+    title: "Session 13 – Listing Requirements",
+    qs: [
+      { q: "SEBI's regulations for issuing capital are…", o: ["LODR", "ICDR", "PIT", "SAST"], a: 1, why: "Issue of Capital and Disclosure Requirements, 2018." },
+      { q: "Obligations of listed companies are in…", o: ["ICDR", "LODR", "FEMA", "SCRA"], a: 1, why: "Listing Obligations and Disclosure Requirements, 2015." },
+      { q: "Loss-making companies usually list through the…", o: ["Profitability route", "QIB route", "Rights route", "Bonus route"], a: 1, why: "At least 75% to qualified institutional buyers." },
+      { q: "Paytm's IPO price was…", o: ["₹949", "₹1,500", "₹2,150", "₹3,000"], a: 2, why: "Top of its price band." },
+      { q: "Paytm closed on listing day about…", o: ["10% up", "Flat", "9% down", "27% down"], a: 3, why: "18 November 2021." },
+      { q: "LIC's issue price was…", o: ["₹867", "₹949", "₹1,000", "₹2,150"], a: 1, why: "It listed at about ₹867." },
+      { q: "In book building, the price cap can be up to… of the floor", o: ["105%", "110%", "120%", "150%"], a: 2, why: "120%." },
+      { q: "Retail share under the profitability route is at least…", o: ["10%", "15%", "35%", "50%"], a: 2, why: "35%." },
+      { q: "Material events must be disclosed within…", o: ["24 hours", "7 days", "30 days", "45 days"], a: 0, why: "Under LODR." },
+      { q: "Minimum public shareholding is…", o: ["10%", "25%", "35%", "51%"], a: 1, why: "25%." }
+    ]
+  },
+  {
+    id: 14,
+    title: "Session 14 – The Money Market",
+    qs: [
+      { q: "Money market instruments mature within…", o: ["1 month", "1 year", "3 years", "5 years"], a: 1, why: "Up to one year." },
+      { q: "Treasury bills are issued by…", o: ["Banks", "Companies", "Central government", "SEBI"], a: 2, why: "Through RBI auctions." },
+      { q: "Commercial paper is issued by…", o: ["Banks only", "Companies and NBFCs", "Government", "RBI"], a: 1, why: "Unsecured short-term notes." },
+      { q: "Certificates of deposit are issued by…", o: ["Banks and FIs", "Companies", "Households", "SEBI"], a: 0, why: "Transferable deposits." },
+      { q: "RBI's March 2020 targeted long-term repos totalled…", o: ["₹10,000 crore", "₹50,000 crore", "₹1 lakh crore", "₹5 lakh crore"], a: 2, why: "Announced 27 March 2020." },
+      { q: "RBI's special facility for mutual funds in April 2020 was…", o: ["₹25,000 crore", "₹50,000 crore", "₹1 lakh crore", "₹3.74 lakh crore"], a: 1, why: "SLF-MF, 27 April 2020." },
+      { q: "TREPS stands for…", o: ["Treasury repo system", "Tri-party repo", "Trade receivables system", "Term repo"], a: 1, why: "Tri-party repo on CCIL." },
+      { q: "Which committee (1987) shaped India's money market?", o: ["Narasimham", "Vaghul", "Kotak", "Janakiraman"], a: 1, why: "Vaghul Committee." },
+      { q: "The 2018 default that hurt NBFC commercial paper was…", o: ["DHFL", "IL&FS", "Yes Bank", "PMC Bank"], a: 1, why: "IL&FS, September 2018." },
+      { q: "The biggest participant in India's money market is…", o: ["SEBI", "RBI", "LIC", "NSE"], a: 1, why: "RBI manages liquidity daily." }
+    ]
+  },
+  {
+    id: 15,
+    title: "Session 15 – Call Money and Bills Market",
+    qs: [
+      { q: "Call money is borrowed for…", o: ["Overnight", "2–14 days", "15 days–1 year", "Over 1 year"], a: 0, why: "Notice money is 2–14 days." },
+      { q: "Notice money is borrowed for…", o: ["Overnight", "2–14 days", "15–90 days", "1 year"], a: 1, why: "2 to 14 days." },
+      { q: "RBI's operating target rate is the…", o: ["Bank rate", "Weighted average call rate", "MCLR", "T-bill yield"], a: 1, why: "WACR." },
+      { q: "Which of these can no longer lend in the call market?", o: ["Commercial banks", "Primary dealers", "Mutual funds", "Co-operative banks"], a: 2, why: "Non-banks exited by 2005." },
+      { q: "Central government T-bills are issued for…", o: ["30/60/90 days", "91/182/364 days", "1/2/3 years", "7/14/28 days"], a: 1, why: "91, 182 and 364 days." },
+      { q: "T-bills pay their return through…", o: ["A coupon", "A discount", "Dividends", "Bonus"], a: 1, why: "Issued below face value." },
+      { q: "The co-operative bank that collapsed in March 2001 was…", o: ["PMC", "Madhavpura Mercantile", "Saraswat", "Global Trust"], a: 1, why: "Exposed to broker Ketan Parekh." },
+      { q: "A T-bill bought at ₹98.50 and repaid at ₹100 after 91 days yields about…", o: ["1.5%", "4%", "6.1%", "9%"], a: 2, why: "(1.5/98.5)×(365/91)." },
+      { q: "The platform for discounting small firms' invoices is…", o: ["TReDS", "SCORES", "NDS-OM", "CCIL"], a: 0, why: "Trade Receivables Discounting System." },
+      { q: "Call rates spike on…", o: ["Holidays", "Tax payment dates", "Weekends", "Budget day only"], a: 1, why: "Cash leaves banks for the government." }
+    ]
+  },
+  {
+    id: 16,
+    title: "Session 16 – CP and CDs",
+    qs: [
+      { q: "Commercial paper is…", o: ["Secured", "Unsecured", "Government-guaranteed", "A bank deposit"], a: 1, why: "An unsecured promissory note." },
+      { q: "CP maturity range is…", o: ["1–7 days", "7 days–1 year", "1–3 years", "Over 3 years"], a: 1, why: "7 days to 1 year." },
+      { q: "Minimum CP denomination is…", o: ["₹1 lakh", "₹5 lakh", "₹10 lakh", "₹1 crore"], a: 1, why: "₹5 lakh." },
+      { q: "A CD differs from a fixed deposit because it is…", o: ["Longer", "Transferable", "Insured", "Tax-free"], a: 1, why: "It can be sold." },
+      { q: "The top short-term credit rating is…", o: ["AAA", "A1+", "P1", "BBB"], a: 1, why: "A1+." },
+      { q: "Franklin Templeton wound up six debt schemes on…", o: ["23 April 2020", "27 March 2020", "1 Aug 2023", "18 Nov 2021"], a: 0, why: "About ₹25,000 crore locked in." },
+      { q: "By July 2023 Franklin investors got back about…", o: ["50%", "80%", "100%", "107.5%"], a: 3, why: "₹27,109 crore." },
+      { q: "SEBI barred Franklin from new debt schemes for…", o: ["6 months", "1 year", "2 years", "5 years"], a: 2, why: "Plus a ₹5 crore penalty." },
+      { q: "Making exiting investors bear the cost of selling is called…", o: ["Side pocketing", "Swing pricing", "Exit load", "Gating"], a: 1, why: "Swing pricing." },
+      { q: "CP was introduced in India in…", o: ["1980", "1990", "2000", "2010"], a: 1, why: "After the Vaghul Committee." }
+    ]
+  },
+  {
+    id: 17,
+    title: "Session 17 – The Capital Market",
+    qs: [
+      { q: "Capital market instruments mature in…", o: ["Under 1 year", "Over 1 year", "Overnight", "Exactly 1 year"], a: 1, why: "Long-term funds." },
+      { q: "A rights issue is offered to…", o: ["The public", "Institutions only", "Existing shareholders", "Employees only"], a: 2, why: "In proportion to holdings." },
+      { q: "A bonus issue raises…", o: ["New capital", "No new money", "Debt", "Foreign capital"], a: 1, why: "Free shares from reserves." },
+      { q: "QIP stands for…", o: ["Qualified institutional placement", "Quick issue plan", "Quoted investment portfolio", "Quarterly issue programme"], a: 0, why: "Fast issue to institutions." },
+      { q: "Buying shares on NSE is a… transaction", o: ["Primary market", "Secondary market", "Money market", "OTC bond"], a: 1, why: "Money moves between investors." },
+      { q: "Reliance's 1977 IPO was priced at…", o: ["₹1", "₹10", "₹100", "₹949"], a: 1, why: "28.2 lakh shares at ₹10." },
+      { q: "About how many investors bought Reliance's 1977 issue?", o: ["5,800", "58,000", "5.8 lakh", "58 lakh"], a: 1, why: "About 58,000." },
+      { q: "Jio Platforms' IPO (Oct 2026) was about…", o: ["₹3,021 crore", "₹18,300 crore", "₹30,213 crore", "₹50,000 crore"], a: 2, why: "₹30,213 crore." },
+      { q: "An FPO is issued by…", o: ["An unlisted company", "A listed company", "The government only", "RBI"], a: 1, why: "Follow-on public offer." },
+      { q: "Government securities are regulated mainly by…", o: ["SEBI", "RBI", "IRDAI", "PFRDA"], a: 1, why: "RBI." }
+    ]
+  },
+  {
+    id: 18,
+    title: "Session 18 – Stock Exchanges and Indices",
+    qs: [
+      { q: "The Sensex has how many stocks?", o: ["20", "30", "50", "100"], a: 1, why: "30." },
+      { q: "The Nifty 50 base value is…", o: ["100", "1,000", "10,000", "500"], a: 1, why: "1,000 on 3 Nov 1995." },
+      { q: "Sensex base year is…", o: ["1875", "1978–79", "1992", "1995"], a: 1, why: "= 100." },
+      { q: "Both indices are weighted by…", o: ["Price", "Full market cap", "Free-float market cap", "Equal weight"], a: 2, why: "Sensex moved to free float in 2003." },
+      { q: "BSE was founded in…", o: ["1875", "1947", "1992", "1994"], a: 0, why: "Asia's oldest exchange." },
+      { q: "NSE began trading in…", o: ["1875", "1988", "1994", "2000"], a: 2, why: "Incorporated 1992." },
+      { q: "India's equity settlement cycle is…", o: ["T+0", "T+1", "T+2", "T+5"], a: 1, why: "Since 2023." },
+      { q: "The Sensex first crossed 80,000 in…", o: ["2021", "2023", "2024", "2026"], a: 2, why: "3 July 2024." },
+      { q: "The Sensex closed 2026 at about…", o: ["72,000", "82,249", "90,000", "100,000"], a: 1, why: "First annual fall since 2015." },
+      { q: "Free float excludes…", o: ["Retail holdings", "Promoter holdings", "Mutual fund holdings", "FPI holdings"], a: 1, why: "Locked-in and promoter shares." }
+    ]
+  },
+  {
+    id: 19,
+    title: "Session 19 – Insider Trading and Disclosure",
+    qs: [
+      { q: "UPSI stands for…", o: ["Unpublished price sensitive information", "Unlisted public share issue", "Uniform price setting index", "Unaudited profit statement"], a: 0, why: "The core of insider trading law." },
+      { q: "India's current insider trading rules are from…", o: ["1992", "2002", "2015", "2020"], a: 2, why: "SEBI (PIT) Regulations, 2015." },
+      { q: "When insiders may not trade is called…", o: ["Lock-in", "Trading window closure", "Circuit breaker", "Quiet period"], a: 1, why: "Around results and major events." },
+      { q: "Rajat Gupta was convicted in…", o: ["2008", "2010", "2012", "2015"], a: 2, why: "15 June 2012." },
+      { q: "Gupta tipped news of Berkshire's investment in…", o: ["Goldman Sachs", "McKinsey", "P&G", "Citigroup"], a: 0, why: "$5 billion, Sept 2008." },
+      { q: "In 1996 HLL bought shares of…", o: ["Tata Tea", "Brooke Bond Lipton", "Nestlé", "ITC"], a: 1, why: "Weeks before their merger." },
+      { q: "HLL bought those shares from…", o: ["LIC", "UTI", "SBI", "GIC"], a: 1, why: "8 lakh shares at ₹350." },
+      { q: "A pre-scheduled, disclosed insider trade is a…", o: ["Trading plan", "Block deal", "Bulk deal", "Buyback"], a: 0, why: "Allowed under the 2015 rules." },
+      { q: "Maximum prison term for insider trading is…", o: ["1 year", "3 years", "10 years", "Life"], a: 2, why: "SEBI Act, Section 24." },
+      { q: "Companies must record who received UPSI in a…", o: ["Register of members", "Structured digital database", "Minute book", "Annual report"], a: 1, why: "SDD." }
+    ]
+  },
+  {
+    id: 20,
+    title: "Session 20 – Corporate Governance",
+    qs: [
+      { q: "Satyam's chairman confessed on…", o: ["16 Dec 2008", "7 Jan 2009", "11 Jan 2009", "9 Apr 2015"], a: 1, why: "\"Like riding a tiger.\"" },
+      { q: "Non-existent cash at Satyam was about…", o: ["₹500 crore", "₹1,230 crore", "₹5,040 crore", "₹24,029 crore"], a: 2, why: "Of ₹5,361 crore shown." },
+      { q: "Who took over Satyam in 2009?", o: ["Infosys", "TCS", "Tech Mahindra", "Wipro"], a: 2, why: "Government-supervised auction." },
+      { q: "Clause 49 came from the committee chaired by…", o: ["Uday Kotak", "Kumar Mangalam Birla", "N.R. Narayana Murthy", "M. Narasimham"], a: 1, why: "1999–2000." },
+      { q: "The 2017 governance committee was chaired by…", o: ["Uday Kotak", "Y.V. Reddy", "Raghuram Rajan", "U.K. Sinha"], a: 0, why: "Kotak Committee." },
+      { q: "Minimum independent directors on a listed board is…", o: ["One-fifth", "One-third", "Half always", "Two-thirds"], a: 1, why: "Half if the chairman is executive or a promoter." },
+      { q: "Related party transactions are first approved by the…", o: ["CEO", "Audit committee", "Auditor", "SEBI"], a: 1, why: "Material ones also need shareholders." },
+      { q: "The conflict between owners and managers is the…", o: ["Agency problem", "Free-rider problem", "Moral hazard", "Adverse selection"], a: 0, why: "In India often promoter vs minority." },
+      { q: "The Maytas deal was proposed in…", o: ["Dec 2008", "Jan 2009", "Apr 2009", "2015"], a: 0, why: "Reversed within hours." },
+      { q: "The auditor regulator set up in 2018 is…", o: ["ICAI", "NFRA", "SFIO", "MCA"], a: 1, why: "National Financial Reporting Authority." }
+    ]
+  }
 ];
